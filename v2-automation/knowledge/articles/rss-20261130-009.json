@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261130-009",
+  "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35233",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462872+00:00",
+  "collected_at": "2026-11-30T14:57:55.462872+00:00",
+  "summary": "该论文提出一种基于智能体（agentic）的方法，自动构造辅助断言（helper assertions），从而将RTL（寄存器传输级）设计的有界证明扩展为无界证明。该方法利用AI智能体迭代生成和优化断言，降低形式验证中人工编写断言的负担，提升验证的自动化程度和可扩展性。其价值在于弥合有界与无界证明之间的鸿沟，为硬件形式验证提供更高效的自动化解决方案。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "reasoning",
+    "code-generation",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361100+00:00"
+}

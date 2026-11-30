@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-019",
+  "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35443",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462917+00:00",
+  "collected_at": "2026-11-30T14:57:55.462917+00:00",
+  "summary": "该论文研究持久化智能体记忆中的修复问题，探讨何时需要对记忆的后代条目进行修复，并对比了基于结构谱系（structural lineage）与基于陈旧状态（stale state）两种判断依据。核心贡献在于提出区分记忆条目是否因结构依赖关系而需要修复，而非仅因状态过时而触发修复，从而提升持久化智能体记忆维护的效率与准确性。该工作对构建长期运行的 LLM 智能体记忆系统具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361133+00:00"
+}

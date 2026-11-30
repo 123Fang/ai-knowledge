@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261130-003",
+  "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35150",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462837+00:00",
+  "collected_at": "2026-11-30T14:57:55.462837+00:00",
+  "summary": "该论文提出Trident三LLM架构，用于保护动态代理式AI系统的安全。通过三个LLM分别承担不同角色（如规划、执行、监控），实现对代理行为的动态安全约束与异常检测。其价值在于为多代理和工具调用场景提供可落地的安全防护框架，降低恶意指令或意外行为带来的风险。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "multi-agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361082+00:00"
+}

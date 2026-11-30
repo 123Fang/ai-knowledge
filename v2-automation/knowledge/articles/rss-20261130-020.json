@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-020",
+  "title": "TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35454",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462922+00:00",
+  "collected_at": "2026-11-30T14:57:55.462922+00:00",
+  "summary": "该论文提出TASTE方法，用于时间敏感问答中的证据选择，通过时间感知的序列证据选择与自适应停止机制，动态决定何时停止收集证据以平衡答案准确性与时效性。该方法针对时间敏感场景下证据时效性影响答案质量的问题，提升了问答系统对时间约束的适应能力，对构建可靠的时序问答系统具有参考价值。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361135+00:00"
+}

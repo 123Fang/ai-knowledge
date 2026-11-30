@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-007",
+  "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35183",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462863+00:00",
+  "collected_at": "2026-11-30T14:57:55.462863+00:00",
+  "summary": "该论文提出「硅形式主义」框架，探讨AI系统（尤其是LLM）在规则、标准和法官角色中的形式化建模与评估方法。核心价值在于为AI治理和司法决策提供可计算的形式化基础，推动AI在规则遵循与评判任务中的可靠性与可解释性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361095+00:00"
+}

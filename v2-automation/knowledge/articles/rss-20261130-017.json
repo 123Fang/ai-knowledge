@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261130-017",
+  "title": "Statistical Guarantees for Probabilistic Circuit Parameter Learning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35434",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462907+00:00",
+  "collected_at": "2026-11-30T14:57:55.462907+00:00",
+  "summary": "该论文研究概率电路（Probabilistic Circuits）的参数学习，为其提供统计保证。概率电路是一种可处理精确推理的深度概率模型，但参数学习的统计性质尚不明确。作者可能提出了新的学习算法或分析了现有方法的统计一致性、收敛速率等理论性质。该工作为概率电路的理论基础提供了重要补充，有助于推动其在需要可靠概率推理的场景中的应用。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361127+00:00"
+}

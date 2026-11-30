@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261130-014",
+  "title": "An agentic system for automated evidence-grounded echocardiography interpretation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35311",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462894+00:00",
+  "collected_at": "2026-11-30T14:57:55.462894+00:00",
+  "summary": "该论文提出了一种用于自动化超声心动图解读的智能体系统，强调基于证据的推理过程。系统可能结合多智能体协作与工具调用，从医学影像中提取结构化信息并生成可追溯的临床结论。其核心价值在于提升超声心动图分析的自动化程度与可解释性，减少人工依赖，并为临床决策提供证据支持。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361119+00:00"
+}

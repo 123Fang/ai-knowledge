@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261130-013",
+  "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35308",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462890+00:00",
+  "collected_at": "2026-11-30T14:57:55.462890+00:00",
+  "summary": "StrikeTwice 提出了一种可复用的图表示方法，用于路径预测任务。该方法通过构建一次图表示并在多次预测中重复使用，减少了重复计算，提升了路径预测的效率。其核心价值在于为图上的路径预测提供了一种高效且可扩展的解决方案，适用于需要频繁进行路径推理的场景。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361111+00:00"
+}

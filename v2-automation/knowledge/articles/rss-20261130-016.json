@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261130-016",
+  "title": "Customer Segmentation and Purchase Prediction Using Explainable AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35373",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462903+00:00",
+  "collected_at": "2026-11-30T14:57:55.462903+00:00",
+  "summary": "该论文将客户细分与购买预测相结合，并引入可解释AI（XAI）方法提升模型透明度，帮助营销人员理解客户分群依据与购买行为驱动因素。其核心价值在于把预测建模与解释性分析统一到客户关系管理场景中，兼顾预测精度与业务可解释性，便于落地到精准营销和客户运营决策。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361125+00:00"
+}

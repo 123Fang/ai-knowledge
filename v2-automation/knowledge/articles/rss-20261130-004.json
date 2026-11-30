@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261130-004",
+  "title": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35156",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462842+00:00",
+  "collected_at": "2026-11-30T14:57:55.462842+00:00",
+  "summary": "该论文对 TreeOPSD（一种面向大语言模型的树状在线偏好自蒸馏方法）在 Qwen3-4B 模型上进行了预注册复现研究，旨在验证原方法结论的可重复性与稳健性。预注册设计提升了实验的透明度和可信度，为 TreeOPSD 的有效性提供了独立证据。该工作对 LLM 对齐与自蒸馏领域的方法学规范具有参考价值，也有助于评估小规模模型上该类技术的实际表现。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361085+00:00"
+}

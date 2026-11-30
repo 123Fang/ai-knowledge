@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-001",
+  "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35062",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462788+00:00",
+  "collected_at": "2026-11-30T14:57:55.462788+00:00",
+  "summary": "该论文提出“社会世界模型”的概念，旨在构建能够模拟社会互动并生成涌现故事与可玩电影化世界的AI系统。核心价值在于将世界模型从物理模拟扩展到社会动态与叙事生成，为交互式娱乐和AI叙事开辟新方向。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "vision"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361035+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261130-005",
+  "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.35158",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-11-30T14:57:55.462851+00:00",
+  "collected_at": "2026-11-30T14:57:55.462851+00:00",
+  "summary": "该论文研究大型语言模型（LLM）在字母序列类比推理任务上的表现，评估不同模型在抽象模式识别和泛化能力上的差异。核心价值在于揭示LLM在符号推理方面的局限性，并为模型推理能力的评估提供新的基准。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-11-30T14:58:37.361088+00:00"
+}
