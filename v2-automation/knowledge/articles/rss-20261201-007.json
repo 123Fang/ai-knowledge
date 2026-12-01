@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261201-007",
+  "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38190",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608332+00:00",
+  "collected_at": "2026-12-01T22:18:04.608332+00:00",
+  "summary": "该论文研究检索增强语言模型（RAG）中证据交互解释的可迁移性，提出选择性验证方法以判断解释是否可跨模型或跨任务迁移。核心价值在于提升RAG解释的可靠性与可复用性，为模型可解释性评估提供新思路。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747324+00:00"
+}

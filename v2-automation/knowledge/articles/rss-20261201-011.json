@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-011",
+  "title": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38228",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608346+00:00",
+  "collected_at": "2026-12-01T22:18:04.608346+00:00",
+  "summary": "该论文研究表示匹配（representation matching）是否会使语言模型的拒绝行为更难被消融，通过受控实验比较迭代线性攻击在不同表示匹配约束下的效果。研究发现表示匹配确实增加了拒绝行为消融的难度，揭示了安全对齐机制与表示层约束之间的交互关系。这项工作为理解LLM安全对齐的鲁棒性提供了新的实证视角，对安全部署和对抗性攻击防御具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747335+00:00"
+}

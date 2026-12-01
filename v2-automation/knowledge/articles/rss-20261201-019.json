@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-019",
+  "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608375+00:00",
+  "collected_at": "2026-12-01T22:18:04.608375+00:00",
+  "summary": "该论文研究MOBA游戏（如Dota 2、英雄联盟）的选人（drafting）问题，将其建模为序列决策过程，并分析价值函数在训练数据支撑集之外的利用行为。作者提出“停留在支撑集上的代价”这一概念，指出过度依赖数据内策略会限制选人质量，而适度的价值函数外推能带来收益但伴随风险。工作为游戏AI中的策略优化与离线强化学习提供了理论洞察和实用指导。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747355+00:00"
+}

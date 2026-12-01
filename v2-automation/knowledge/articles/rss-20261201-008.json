@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-008",
+  "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38195",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608336+00:00",
+  "collected_at": "2026-12-01T22:18:04.608336+00:00",
+  "summary": "该论文研究在不可逆结果场景下，利用潜在世界模型进行应急规划的问题。核心在于让智能体在潜在空间中对未来进行推演，以规避不可逆的灾难性后果，从而提升决策的安全性与鲁棒性。该工作将世界模型与风险敏感的规划相结合，对强化学习与自主智能体的安全部署具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747328+00:00"
+}

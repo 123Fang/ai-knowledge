@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261201-005",
+  "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38108",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608323+00:00",
+  "collected_at": "2026-12-01T22:18:04.608323+00:00",
+  "summary": "该论文提出StateForge方法，通过状态变化监督自动合成可验证的长程工具使用数据，用于训练工具使用智能体。其核心价值在于解决长程任务中数据难以验证和获取的问题，提升智能体在复杂多步工具调用中的可靠性和可训练性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747314+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-017",
+  "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38294",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608365+00:00",
+  "collected_at": "2026-12-01T22:18:04.608365+00:00",
+  "summary": "RSI-Atlas 提出了一种将论文中的研究步骤从松散引用链转化为可验证研究步骤的方法，旨在提升 AI 研究流程的可复现性与可信度。该工作通过结构化表示和验证机制，帮助研究者追踪和确认研究步骤的有效性，对自动化科研和评估具有参考价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747350+00:00"
+}

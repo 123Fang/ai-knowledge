@@ -1,0 +1,19 @@
+{
+  "id": "github-20261201-008",
+  "title": "windreach/ergatai",
+  "source": "github",
+  "source_url": "https://github.com/windreach/ergatai",
+  "author": "windreach",
+  "published_at": "2026-11-30T09:21:41Z",
+  "collected_at": "2026-12-01T22:18:03.069213+00:00",
+  "summary": "windreach/ergatai 是一个轻量级、优雅的桌面应用，用于集中管理各类 AI Agent。它提供统一的界面来组织、监控和调度多个 Agent，降低多 Agent 场景下的管理复杂度。该项目适合需要同时运行和协调多个 Agent 的开发者与团队，提升工作流效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747286+00:00"
+}

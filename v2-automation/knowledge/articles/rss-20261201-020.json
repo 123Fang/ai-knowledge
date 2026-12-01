@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-020",
+  "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38325",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608378+00:00",
+  "collected_at": "2026-12-01T22:18:04.608378+00:00",
+  "summary": "该论文研究MOBA游戏（如Dota 2、英雄联盟）的选人阶段（drafting），提出一种考虑玩家个人英雄池和偏好的选人价值评估与提案方法，以优化团队阵容搜索。核心价值在于将玩家因素纳入选人决策，提升推荐的实际可用性和团队胜率，属于AI在游戏决策辅助领域的应用创新。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747357+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261201-001",
+  "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38066",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608261+00:00",
+  "collected_at": "2026-12-01T22:18:04.608261+00:00",
+  "summary": "TextCanvasBench 是一个针对复杂长文本图像生成任务的综合性基准测试，旨在系统评估模型在生成包含大量文本的图像时的准确性和布局能力。该基准填补了现有评估在长文本场景下的空白，为文本到图像生成领域提供了更全面的衡量标准，有助于推动模型在复杂文本渲染任务上的改进。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747301+00:00"
+}

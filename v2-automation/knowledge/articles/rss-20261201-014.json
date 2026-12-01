@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261201-014",
+  "title": "From Scientific Controversies to Structured Understandings: Reflective Analysis in Artificial Intelligence, Cognitive Science, and Computing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38269",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608356+00:00",
+  "collected_at": "2026-12-01T22:18:04.608356+00:00",
+  "summary": "该论文探讨了人工智能、认知科学和计算领域中的科学争议如何通过反思性分析转化为结构化理解。它提出了一种方法论框架，用于系统性地梳理和整合对立观点，从而促进跨学科的知识融合。这项工作为AI研究中的争议性议题（如可解释性、意识等）提供了元分析视角，有助于推动更稳健的理论构建。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747343+00:00"
+}

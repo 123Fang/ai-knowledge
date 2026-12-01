@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261201-012",
+  "title": "Similar patients make language models predict death less often, not better",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2611.38231",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-01T22:18:04.608349+00:00",
+  "collected_at": "2026-12-01T22:18:04.608349+00:00",
+  "summary": "该论文探讨了在医疗预测任务中，为语言模型提供相似患者的历史数据（即基于相似病例的上下文）对模型预测死亡的影响。研究发现，这种相似患者信息虽然降低了模型预测死亡的频率，但并未提升预测准确性，反而可能引入偏差。该工作揭示了检索增强生成（RAG）在临床决策支持中的潜在风险，强调了评估模型预测校准与公平性的重要性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-01T22:18:46.747338+00:00"
+}
