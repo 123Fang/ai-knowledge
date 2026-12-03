@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-011",
+  "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295000+00:00",
+  "collected_at": "2026-12-03T03:29:57.295000+00:00",
+  "summary": "GLIMPSE 提出了一种让 LLM 智能体在实时地图服务中可靠执行任务的方法，通过探测（Probing）、采样（Sampling）和执行（Execution）三个阶段，将智能体的推理与动态地图 API 的实时状态对齐。该方法解决了 LLM 智能体在非结构化、实时变化的外部服务中接地（grounding）困难的问题，提升了工具使用的准确性和鲁棒性。其价值在于为智能体与实时地图服务的集成提供了可复用的框架，推动了 LLM 在现实世界动态环境中的部署。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590814+00:00"
+}

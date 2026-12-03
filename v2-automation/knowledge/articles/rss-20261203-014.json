@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-014",
+  "title": "Implementation Matters in Monitorability Evaluations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00347",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295010+00:00",
+  "collected_at": "2026-12-03T03:29:57.295010+00:00",
+  "summary": "该论文探讨了AI可监控性评估中实现细节的重要性，指出评估结果可能因实现方式的不同而产生显著差异。核心价值在于强调可监控性评估需要标准化和透明化的实现规范，以避免误导性结论。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590823+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-001",
+  "title": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00004",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294902+00:00",
+  "collected_at": "2026-12-03T03:29:57.294902+00:00",
+  "summary": "该论文提出了一种面向电池老化动力学的缺失机制发现方法，通过引入“意识”机制（awareness-enabled physics）来增强物理模型对未建模动态的识别能力。其核心价值在于将物理先验与数据驱动方法结合，自动发现传统模型忽略的退化机制，提升电池寿命预测与健康管理的可靠性。该工作为复杂动力系统中的机制发现提供了新思路，对电池工程与科学机器学习领域具有参考意义。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590762+00:00"
+}

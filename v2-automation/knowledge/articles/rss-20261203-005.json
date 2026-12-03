@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-005",
+  "title": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00081",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294974+00:00",
+  "collected_at": "2026-12-03T03:29:57.294974+00:00",
+  "summary": "该论文研究在线自演化投机解码（speculative decoding）中何时进行推测、何时进行学习的调度问题，提出一种负载感知（workload-aware）的控制机制，根据实时工作负载特征动态决定投机解码与模型学习的时机。其核心价值在于提升大语言模型推理效率与自适应能力，为投机解码在动态负载场景下的部署提供更优策略。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590792+00:00"
+}

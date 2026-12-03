@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-012",
+  "title": "SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00337",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295003+00:00",
+  "collected_at": "2026-12-03T03:29:57.295003+00:00",
+  "summary": "该论文提出 SLED 框架，用于评估大语言模型在低资源、领域特定法律问答任务中作为答案生成者和评判者的表现。研究关注 LLM 在专业法律领域的可靠性，以及模型自评或互评作为自动评估手段的有效性。其价值在于为低资源专业领域的 LLM 评估提供方法参考，并揭示 LLM-as-judge 在法律场景中的适用边界。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590817+00:00"
+}

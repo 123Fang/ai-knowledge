@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-013",
+  "title": "Knowledge or Capability? Choosing the Model and Its Document as One Decision",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00339",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295006+00:00",
+  "collected_at": "2026-12-03T03:29:57.295006+00:00",
+  "summary": "该论文探讨了在构建AI系统时，模型选择与文档选择应作为一个联合决策而非独立步骤，分析了知识（文档）与能力（模型）之间的权衡关系。研究提出了一个统一框架来评估不同模型-文档组合对任务性能的影响，并给出了选择策略。其价值在于帮助开发者避免次优的模型与文档搭配，提升系统整体效果。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590820+00:00"
+}

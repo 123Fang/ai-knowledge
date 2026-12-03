@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-015",
+  "title": "Separating Base-Model and RL Contributions to Math Reasoning Gains",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00364",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295013+00:00",
+  "collected_at": "2026-12-03T03:29:57.295013+00:00",
+  "summary": "该论文研究如何分离基础模型能力与强化学习（RL）对数学推理性能提升的贡献，通过控制实验和消融分析量化两者影响。其价值在于为RL在推理任务中的实际作用提供清晰归因，帮助研究者更理性地设计训练策略和评估方法。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590828+00:00"
+}

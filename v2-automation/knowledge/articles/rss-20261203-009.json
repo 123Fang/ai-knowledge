@@ -1,0 +1,17 @@
+{
+  "id": "rss-20261203-009",
+  "title": "Improved Wire Lower Bounds for Constant-Depth Threshold Circuits Computing Parity",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00239",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294992+00:00",
+  "collected_at": "2026-12-03T03:29:57.294992+00:00",
+  "summary": "该论文研究了常数深度阈值电路计算奇偶校验函数的连线复杂度下界，提出了改进的连线下界。这一结果深化了对阈值电路计算能力的理论理解，对电路复杂性理论有重要贡献。",
+  "score": 7,
+  "tags": [
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590808+00:00"
+}

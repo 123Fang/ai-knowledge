@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-020",
+  "title": "One Encoder, Many Nuances: Adding On-Device Text Classification Tasks in Closed Form",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00445",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295031+00:00",
+  "collected_at": "2026-12-03T03:29:57.295031+00:00",
+  "summary": "该论文提出一种在设备端为文本分类任务添加新能力的方法，通过闭式解（closed form）在单个编码器上实现多种细微差别的分类，无需重新训练整个模型。其核心价值在于高效、低资源地扩展设备端AI功能，支持个性化与隐私保护场景。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590842+00:00"
+}

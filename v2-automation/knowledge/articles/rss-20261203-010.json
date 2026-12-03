@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-010",
+  "title": "INTERACT-Med: Clinically Grounded and Controllable Patient Simulation for Medical Agent Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00262",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294996+00:00",
+  "collected_at": "2026-12-03T03:29:57.294996+00:00",
+  "summary": "该论文提出 INTERACT-Med，一种用于评估医疗 AI agent 的临床接地且可控的患者模拟框架。其核心在于构建具有临床依据的患者模拟器，使医疗 agent 的评估更贴近真实临床场景，并支持对模拟过程进行可控调节。该工作为医疗 agent 的可靠评估提供了新方法，有助于推动医疗 AI 的安全部署与性能验证。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590811+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-006",
+  "title": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00095",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294980+00:00",
+  "collected_at": "2026-12-03T03:29:57.294980+00:00",
+  "summary": "该论文提出了一种用于农业燃料需求预测的多准则决策支持框架，通过领域特定的特征工程比较了多种机器学习方法。研究展示了如何结合领域知识提升预测性能，并为农业能源管理提供决策支持。其价值在于将机器学习与领域特征工程结合，解决实际农业燃料需求预测问题。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590795+00:00"
+}

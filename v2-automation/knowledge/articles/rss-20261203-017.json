@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-017",
+  "title": "Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00409",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295020+00:00",
+  "collected_at": "2026-12-03T03:29:57.295020+00:00",
+  "summary": "该论文研究在提示注入攻击下科学声明验证的鲁棒性问题，提出源排除（Source Exclusion）和数据标记（Datamarking）两种防御策略，旨在防止恶意注入内容干扰验证结果。通过系统评估这些方法在对抗性场景中的有效性，为构建安全的科学事实核查系统提供了实用指导。该工作对提升LLM在开放环境下的可信度具有重要价值。",
+  "score": 7,
+  "tags": [
+    "security",
+    "evaluation",
+    "llm",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590834+00:00"
+}

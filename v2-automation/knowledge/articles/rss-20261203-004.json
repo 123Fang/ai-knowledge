@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-004",
+  "title": "Relational State Memory: Remembering What Relationships Become",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00020",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294966+00:00",
+  "collected_at": "2026-12-03T03:29:57.294966+00:00",
+  "summary": "该论文提出了一种关系状态记忆（Relational State Memory）机制，用于在AI系统中动态追踪和记忆实体间关系的变化过程，而非仅存储静态关系快照。其核心价值在于增强智能体对时序关系演化的理解与推理能力，适用于需要长期关系建模的场景，如多智能体协作与动态知识图谱更新。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590789+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-002",
+  "title": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00012",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294952+00:00",
+  "collected_at": "2026-12-03T03:29:57.294952+00:00",
+  "summary": "该论文研究跨城市轨迹恢复问题，指出道路ID在不同城市间无法直接迁移，并提出道路集合自适应方法，使模型能够适应新的道路网络。其核心价值在于提升轨迹恢复模型在跨城市场景下的泛化能力，减少对目标城市标注数据的依赖。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590781+00:00"
+}

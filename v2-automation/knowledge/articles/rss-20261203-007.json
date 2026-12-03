@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-007",
+  "title": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00126",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294984+00:00",
+  "collected_at": "2026-12-03T03:29:57.294984+00:00",
+  "summary": "该论文探讨了AI在数学猜想上的能力，超越了传统的定理证明任务。研究可能构建了评估框架，测试大语言模型对未解决数学猜想的理解与推理难度，揭示了当前AI在数学发现中的局限与潜力。其价值在于为AI数学推理提供了新的评测维度，并指导未来模型在高级数学问题上的改进方向。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590798+00:00"
+}

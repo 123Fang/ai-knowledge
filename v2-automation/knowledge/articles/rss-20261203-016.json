@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-016",
+  "title": "Physical Coding for Brownfield Laboratory Automation with Multi-Modal Agentic Mobile AI Robot",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00384",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295017+00:00",
+  "collected_at": "2026-12-03T03:29:57.295017+00:00",
+  "summary": "该论文提出了一种面向棕地实验室自动化的物理编码方法，结合多模态智能体移动AI机器人，实现现有实验室环境的智能化改造。核心价值在于利用多模态感知与智能体决策，使移动机器人能够适应非结构化实验室场景，完成复杂操作任务，降低自动化升级成本。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "vision",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590831+00:00"
+}

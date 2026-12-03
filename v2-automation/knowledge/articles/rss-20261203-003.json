@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-003",
+  "title": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00018",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294961+00:00",
+  "collected_at": "2026-12-03T03:29:57.294961+00:00",
+  "summary": "该论文探讨了具身智能体在技能选择过程中如何从内部证据（如感知不确定性、预测误差）过渡到行为承诺（即实际执行某一技能）的决策机制。研究可能提出了一个计算模型或框架，用于解释智能体如何基于内部证据积累做出行为承诺，从而在不确定环境中实现高效技能选择。其价值在于为具身智能的决策理论提供了新的视角，并可能对机器人技能学习与执行产生启发。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590785+00:00"
+}

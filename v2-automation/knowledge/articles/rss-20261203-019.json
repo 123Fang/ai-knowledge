@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261203-019",
+  "title": "DRIFT: Unsupervised Unlearnable Segmentation via Semantic Structure Disruption",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00438",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295028+00:00",
+  "collected_at": "2026-12-03T03:29:57.295028+00:00",
+  "summary": "该论文提出DRIFT方法，通过语义结构破坏实现无监督的不可学习分割，旨在防止分割模型未经授权利用图像数据进行训练。其核心价值在于无需标注即可生成不可学习样本，保护数据隐私并抵御模型窃取，为视觉数据安全提供了新思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590839+00:00"
+}

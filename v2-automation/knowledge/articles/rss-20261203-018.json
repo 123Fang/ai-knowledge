@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261203-018",
+  "title": "FormalClaw: Reliable Agent Communication through Verification-Grounded Protocol",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00411",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.295024+00:00",
+  "collected_at": "2026-12-03T03:29:57.295024+00:00",
+  "summary": "FormalClaw 提出了一种基于验证的协议，用于实现可靠的智能体通信。该协议通过形式化验证方法确保智能体之间消息的完整性和正确性，从而提升多智能体系统的可靠性。其核心价值在于为智能体通信提供了可验证的安全保障，适用于对可靠性要求较高的多智能体协作场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "security",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590837+00:00"
+}

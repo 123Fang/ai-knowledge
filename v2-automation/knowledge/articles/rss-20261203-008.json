@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261203-008",
+  "title": "Scaling Proactive Compute: When Agents Anticipate the Task",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.00191",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-03T03:29:57.294988+00:00",
+  "collected_at": "2026-12-03T03:29:57.294988+00:00",
+  "summary": "该论文探讨了主动计算（proactive compute）在AI智能体中的扩展问题，提出让智能体提前预判任务需求并主动分配计算资源。核心价值在于提升智能体在动态环境中的响应效率与任务完成质量，为智能体系统的计算调度与资源管理提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-03T03:30:40.590801+00:00"
+}
