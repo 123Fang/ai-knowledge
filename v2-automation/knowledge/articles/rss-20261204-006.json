@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-006",
+  "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-04T05:00:25.519135+00:00",
+  "collected_at": "2026-12-04T05:00:25.519135+00:00",
+  "summary": "该文章探讨了通过配置方式实现 Harness Engineering（测试/评估框架工程）的实践，对比了 VAKRA 与 CUGA 两个系统在配置驱动设计上的经验教训。核心价值在于展示了如何用声明式配置替代硬编码来构建和调整 AI 智能体的评估与运行框架，从而提升可维护性与复用性。文章属于工程实践分享，适合有一定智能体开发经验的读者参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T05:00:58.932307+00:00"
+}

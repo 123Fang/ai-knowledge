@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261204-004",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don&apos;t Tell You",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-04T05:00:25.519127+00:00",
+  "collected_at": "2026-12-04T05:00:25.519127+00:00",
+  "summary": "EVA-Bench 是一个用于评估 AI 智能体在真实任务中表现的基准测试，此前主要基于英语。本文介绍了该基准的多语言扩展版本，揭示了仅依赖英语分数会掩盖模型在其他语言上的性能缺陷。通过在多语言场景下测试智能体的工具使用、推理和任务完成能力，文章展示了跨语言评估的必要性，并为开发者提供了更全面的模型选择依据。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "agent",
+    "llm",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T05:00:58.932301+00:00"
+}

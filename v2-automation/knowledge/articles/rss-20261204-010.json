@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261204-010",
+  "title": "Edge AI in wonderland",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-04T05:00:25.519152+00:00",
+  "collected_at": "2026-12-04T05:00:25.519152+00:00",
+  "summary": "本文探讨了边缘AI（Edge AI）在资源受限设备上的部署挑战与机遇，重点介绍了模型压缩、量化以及高效推理框架等关键技术。文章结合Hugging Face生态中的工具，展示了如何将大模型适配到边缘设备，并讨论了实际应用中的性能与功耗权衡。其价值在于为开发者提供了从云端到边缘的落地实践指南，降低了边缘AI的入门门槛。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-04T05:00:58.932319+00:00"
+}
