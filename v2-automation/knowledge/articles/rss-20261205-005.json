@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-005",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-05T12:59:57.118763+00:00",
+  "collected_at": "2026-12-05T12:59:57.118763+00:00",
+  "summary": "Ash 是 Hugging Face 博客介绍的一个面向边缘设备构建的领先物理 AI 模型。该模型专注于在资源受限的边缘环境中实现物理智能，可能涉及机器人、传感器数据处理或实时决策等场景。其核心价值在于将先进的物理 AI 能力部署到边缘端，降低延迟、提升隐私保护并减少对云端的依赖。",
+  "score": 7,
+  "tags": [
+    "deployment",
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T13:00:36.827353+00:00"
+}

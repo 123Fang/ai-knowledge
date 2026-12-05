@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261205-004",
+  "title": "I quit big tech to build with AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://drawsolve.com/blog/building-with-ai",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-05T12:59:56.641271+00:00",
+  "collected_at": "2026-12-05T12:59:56.641271+00:00",
+  "summary": "该内容讲述了一位工程师离开大型科技公司，利用AI技术进行独立创业或项目开发的故事。核心价值在于分享从大厂到AI创业的转型经验、技术选型思路以及实际构建AI产品的实践心得。对于关注AI应用落地和职业发展的技术人员具有参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-05T13:00:36.827350+00:00"
+}
