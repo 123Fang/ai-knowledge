@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261207-004",
+  "title": "OwnPI: Your Own Principal Investigator",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06341",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260412+00:00",
+  "collected_at": "2026-12-07T14:47:36.260412+00:00",
+  "summary": "OwnPI 是一个基于多智能体架构的自动化科研助手系统，旨在模拟首席研究员（PI）的角色，自主完成文献调研、实验设计、代码实现与结果分析等科研流程。该系统通过协调多个 LLM 智能体分工协作，提升了科研自动化程度与效率。其核心价值在于探索 AI 驱动科学发现的可行性，为研究者提供可定制的智能科研工作流。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "agent",
+    "reasoning",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679066+00:00"
+}

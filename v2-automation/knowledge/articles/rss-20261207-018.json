@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-018",
+  "title": "Bayesian Models for Clinical Decisions over Multi-Modal Data in Oncology",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06564",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260482+00:00",
+  "collected_at": "2026-12-07T14:47:36.260482+00:00",
+  "summary": "该论文探讨了在肿瘤学临床决策中，如何利用贝叶斯模型整合多模态数据（如影像、基因组和临床记录）以支持个性化治疗。其核心价值在于提供不确定性量化的概率框架，增强临床决策的可解释性和可靠性，并可能推动多模态AI在医疗领域的实际部署。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679113+00:00"
+}

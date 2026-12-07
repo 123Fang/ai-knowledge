@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-020",
+  "title": "MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06667",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260493+00:00",
+  "collected_at": "2026-12-07T14:47:36.260493+00:00",
+  "summary": "MeterPrint 提出了一种通过令牌使用侧信道进行黑盒 LLM 识别的新方法。该方法利用模型在生成文本时消耗的令牌数量模式（如输入输出长度分布）作为指纹，无需访问模型内部即可区分不同 LLM。这项技术为模型溯源、API 滥用检测和供应链安全提供了实用价值，同时揭示了令牌使用模式可能泄露模型身份的安全隐患。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679119+00:00"
+}

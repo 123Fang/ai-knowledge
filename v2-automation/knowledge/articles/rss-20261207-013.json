@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261207-013",
+  "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06477",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260461+00:00",
+  "collected_at": "2026-12-07T14:47:36.260461+00:00",
+  "summary": "该论文研究如何让AI系统模仿人类解决魔方的方法，可能涉及启发式搜索、分阶段策略或认知建模，以提升问题求解的效率和可解释性。其价值在于将人类直觉与算法结合，为复杂组合优化问题提供新思路，并可能推动可解释AI和类人推理的研究。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679098+00:00"
+}

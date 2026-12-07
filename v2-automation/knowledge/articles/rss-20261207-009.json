@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-009",
+  "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06384",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260444+00:00",
+  "collected_at": "2026-12-07T14:47:36.260444+00:00",
+  "summary": "该论文提出了一种基于自适应JEV级联的在线LLM评判方法，通过误差控制机制将置信度转化为可靠性，旨在解决LLM作为评判者时的误差累积问题。该方法动态调整评判级联的深度，在保证评判质量的同时优化计算效率，为LLM评估的可靠部署提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679086+00:00"
+}

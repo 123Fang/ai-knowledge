@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-016",
+  "title": "Enhancing Reasoning Reliability in LLMs with Tandem Training: Chess as a Model System",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06546",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260473+00:00",
+  "collected_at": "2026-12-07T14:47:36.260473+00:00",
+  "summary": "该论文提出一种串联训练（Tandem Training）方法，通过让两个LLM相互协作与校验来提升推理可靠性，并以国际象棋作为模型系统进行验证。该方法旨在减少LLM在复杂推理任务中的错误传播，增强输出的一致性与正确性。实验表明串联训练能有效改善模型在棋类决策中的表现，为提升LLM推理可靠性提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679108+00:00"
+}

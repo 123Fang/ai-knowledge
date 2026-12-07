@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261207-006",
+  "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06351",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260429+00:00",
+  "collected_at": "2026-12-07T14:47:36.260429+00:00",
+  "summary": "TRACE 是一个用于评估基于文本的智能体因果估计的新基准，重点关注协变量偏移和后验偏移两种分布变化场景。该工作系统性地检验了 LLM 智能体在从自然语言描述中识别因果结构并进行因果效应估计时的鲁棒性，揭示了现有方法在分布偏移下的性能退化问题。其价值在于为因果推理与智能体评估的交叉领域提供了标准化测试平台，推动了更可靠的文本驱动因果推断方法的发展。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679076+00:00"
+}

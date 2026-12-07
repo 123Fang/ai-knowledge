@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-005",
+  "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06345",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260421+00:00",
+  "collected_at": "2026-12-07T14:47:36.260421+00:00",
+  "summary": "该论文从测度论视角提出“语言质量精度”概念，用于分析有限日志与无限模型语言之间的关系。它建立了有限观测数据与无限生成语言之间的数学桥梁，为理解大语言模型的泛化能力和评估提供理论基础。这项工作有助于更严谨地刻画模型语言分布的收敛性与精度，对LLM的理论分析和评估方法具有潜在价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679069+00:00"
+}

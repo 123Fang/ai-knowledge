@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-011",
+  "title": "Unlabeled Prompt Optimization Through Multi-Agent Clustering of Execution Trajectories",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06387",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260453+00:00",
+  "collected_at": "2026-12-07T14:47:36.260453+00:00",
+  "summary": "该论文提出一种无需人工标注的提示优化方法，通过多智能体聚类执行轨迹来改进提示。核心在于利用多个智能体执行任务产生的轨迹进行聚类分析，自动识别有效提示模式，从而降低对标注数据的依赖。该方法有望提升提示工程的自动化程度和效率，适用于复杂任务场景。",
+  "score": 7,
+  "tags": [
+    "prompt-engineering",
+    "multi-agent",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679092+00:00"
+}

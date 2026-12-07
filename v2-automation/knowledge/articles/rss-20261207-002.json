@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-002",
+  "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06327",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260398+00:00",
+  "collected_at": "2026-12-07T14:47:36.260398+00:00",
+  "summary": "该论文探讨大型语言模型（LLM）在经典影响图（一种决策分析模型）上自主执行决策分析的能力边界。研究通过实验评估LLM在决策分析任务中的表现，识别其能够自主完成的部分与需要人类干预的环节。这项工作有助于理解LLM在结构化决策支持中的适用性与局限性，为决策分析自动化提供了实证依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679058+00:00"
+}

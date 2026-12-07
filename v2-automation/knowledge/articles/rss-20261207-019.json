@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-019",
+  "title": "Calibrated Closed-Form Direct Knowledge Editing in Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06650",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260489+00:00",
+  "collected_at": "2026-12-07T14:47:36.260489+00:00",
+  "summary": "该论文研究语言模型中的直接知识编辑问题，提出了一种校准的闭式（closed-form）知识编辑方法，旨在高效地修改模型内部存储的特定事实知识而无需重新训练。其核心价值在于通过校准机制提升闭式编辑的准确性与稳定性，减少对无关知识的副作用，为LLM知识更新提供更可靠的技术路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679116+00:00"
+}

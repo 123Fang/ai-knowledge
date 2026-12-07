@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261207-014",
+  "title": "Acquiring Formal Temporal-Abstraction and Therapy-Planning Knowledge from Free-Text Clinical Guidelines Using Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.06494",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-07T14:47:36.260465+00:00",
+  "collected_at": "2026-12-07T14:47:36.260465+00:00",
+  "summary": "该论文研究如何利用大语言模型从自由文本临床指南中自动抽取形式化的时间抽象知识与治疗规划知识，将非结构化医学文本转化为可被计算机推理和执行的规则结构。其核心价值在于打通临床指南与自动化临床决策支持系统之间的鸿沟，减少人工知识工程成本，并提升治疗规划的可解释性与可验证性。方法上结合了LLM的信息抽取能力与形式化知识表示，属于LLM在医疗知识工程中的典型应用。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-07T14:48:17.679101+00:00"
+}
