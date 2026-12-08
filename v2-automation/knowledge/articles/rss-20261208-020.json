@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-020",
+  "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08369",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971033+00:00",
+  "collected_at": "2026-12-08T15:13:46.971033+00:00",
+  "summary": "该论文指出，在自编辑智能体框架中，仅依赖门控存在性（gate presence）作为安全不变量是不够的，因为门控可能被绕过或失效。作者提出语义地板（semantic floors）的概念，即通过语义层面的约束来确保智能体自我编辑时的安全性。这项工作揭示了现有安全机制的脆弱性，并为设计更鲁棒的智能体安全框架提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "security",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318747+00:00"
+}

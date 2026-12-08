@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261208-015",
+  "title": "Speech-to-Text Translation for Swahili",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08323",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971018+00:00",
+  "collected_at": "2026-12-08T15:13:46.971018+00:00",
+  "summary": "该论文研究斯瓦希里语的语音到文本翻译任务，探索如何将语音识别与机器翻译结合，直接实现从语音到目标语言的翻译。其价值在于为低资源语言（斯瓦希里语）提供端到端的语音翻译方案，推动语音技术在多语言场景下的应用。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318737+00:00"
+}

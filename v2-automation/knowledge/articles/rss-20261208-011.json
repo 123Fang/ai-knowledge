@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-011",
+  "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08285",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971005+00:00",
+  "collected_at": "2026-12-08T15:13:46.971005+00:00",
+  "summary": "该论文探讨了多模态大语言模型（Multi-modal LLMs）在虚拟环境中对人类行为进行细致分析的应用。研究可能涉及结合视觉、文本等多模态数据来理解用户在虚拟环境中的复杂行为模式，提升行为分析的准确性和深度。其价值在于为虚拟环境中的用户体验研究、人机交互优化以及行为监测提供了新的技术手段。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "vision",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318726+00:00"
+}

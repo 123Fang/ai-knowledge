@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261208-009",
+  "title": "Off-Policy Hindsight Distillation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08251",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.970998+00:00",
+  "collected_at": "2026-12-08T15:13:46.970998+00:00",
+  "summary": "该论文提出 Off-Policy Hindsight Distillation（离策略事后蒸馏），一种面向强化学习智能体的训练方法，利用事后重标记（hindsight relabeling）生成的成功轨迹作为教师信号，对离策略数据进行知识蒸馏，从而提升样本效率与稀疏奖励下的学习性能。其核心价值在于将事后经验回放与蒸馏学习结合，缓解稀疏奖励场景中正样本稀缺的问题，为智能体训练提供更高效的监督信号。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318721+00:00"
+}

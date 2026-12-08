@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-019",
+  "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08363",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971029+00:00",
+  "collected_at": "2026-12-08T15:13:46.971029+00:00",
+  "summary": "该论文提出了一种基于元数据与文本的可阈值混合搜索方法，并将其应用于安全领域的智能体记忆存储。通过结合元数据过滤与文本检索，该方法能够动态调整阈值以平衡精确率与召回率，提升智能体在安全场景下的记忆检索效率与准确性。其核心价值在于为智能体记忆管理提供了一种可配置、可解释的混合检索机制，有助于增强安全应用中的上下文感知与决策支持能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "rag",
+    "security",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318746+00:00"
+}

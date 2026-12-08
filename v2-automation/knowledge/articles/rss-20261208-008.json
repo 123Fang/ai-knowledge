@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-008",
+  "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08245",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.970995+00:00",
+  "collected_at": "2026-12-08T15:13:46.970995+00:00",
+  "summary": "该论文探讨了人类与AI在优化建模中的协作问题，指出当前AI方法可能高效地解决了错误的问题定义，而非真正辅助人类建模。作者重新审视了人机协作的流程，提出应关注问题形式化与模型验证环节的交互设计。研究价值在于提醒领域重视问题理解与建模意图对齐，而非单纯追求求解效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318717+00:00"
+}

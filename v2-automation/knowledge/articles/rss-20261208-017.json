@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-017",
+  "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08350",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971023+00:00",
+  "collected_at": "2026-12-08T15:13:46.971023+00:00",
+  "summary": "该论文提出了一种合成生成形式化与非形式化语句对的方法，用于自动形式化（autoformalization）任务的评估。通过自动构建大规模、多样化的配对数据，解决了人工标注成本高、现有基准稀缺的问题。该方法为衡量大语言模型将自然语言数学陈述转化为形式化证明的能力提供了可扩展的评测手段，对推动自动形式化研究具有实用价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "reasoning",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318741+00:00"
+}

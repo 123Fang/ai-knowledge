@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-016",
+  "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08332",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971020+00:00",
+  "collected_at": "2026-12-08T15:13:46.971020+00:00",
+  "summary": "该论文提出了一种面向企业部署的负责任AI策略决策层与护栏校准方法，旨在将AI安全信号转化为可执行的企业行动。核心贡献在于构建了一个策略决策层，并设计了护栏校准机制，以平衡安全约束与业务需求。该方法已在真实环境中部署，具有较高的实用价值，为AI安全治理提供了可落地的工程方案。",
+  "score": 8,
+  "tags": [
+    "llm",
+    "deployment",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318739+00:00"
+}

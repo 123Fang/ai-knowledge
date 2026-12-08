@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261208-007",
+  "title": "A Common Decomposition of Errors in User Simulation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08240",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.970992+00:00",
+  "collected_at": "2026-12-08T15:13:46.970992+00:00",
+  "summary": "该论文针对用户模拟（user simulation）中的误差提出了一种通用的分解框架，将模拟用户与真实用户之间的偏差系统地拆解为多个可归因的来源。这一分解有助于研究者更精确地诊断用户模拟器的失效模式，从而改进模拟质量并提升下游评估的可靠性。该工作对依赖用户模拟的对话系统与智能体评估具有方法论价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "agent",
+    "llm"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318715+00:00"
+}

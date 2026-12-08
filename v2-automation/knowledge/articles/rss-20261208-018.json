@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261208-018",
+  "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.08353",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-08T15:13:46.971026+00:00",
+  "collected_at": "2026-12-08T15:13:46.971026+00:00",
+  "summary": "该论文提出一种成本高效的协作推理框架，让小语言模型（SLM）负责生成推理步骤，大语言模型（LLM）仅提供建议或指导，从而在保持推理质量的同时显著降低计算成本。核心价值在于探索大小模型协同的推理范式，为资源受限场景下的复杂推理任务提供了一种可落地的折中方案。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-08T15:14:28.318743+00:00"
+}
