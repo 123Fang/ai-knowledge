@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261209-003",
+  "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11766",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948530+00:00",
+  "collected_at": "2026-12-09T17:41:30.948530+00:00",
+  "summary": "该论文提出了一种基于图结构的多模态智能体，用于电力线路运维中的可信决策。通过将知识图谱与多模态感知（如视觉和文本）相结合，智能体能够进行可解释的推理和工具调用，提升运维任务的安全性和可靠性。核心价值在于为高风险工业场景提供了一种可验证、可追溯的 AI 辅助方案，平衡了自动化效率与人工信任。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "vision",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609676+00:00"
+}

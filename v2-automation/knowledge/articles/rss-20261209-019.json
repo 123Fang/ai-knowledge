@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261209-019",
+  "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.12036",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948622+00:00",
+  "collected_at": "2026-12-09T17:41:30.948622+00:00",
+  "summary": "该论文综述了大语言模型（LLM）在交通系统管理与运营（TSMO）中的演进，从早期的聊天机器人应用扩展到交通控制器等实时决策场景。文章系统梳理了LLM在交通领域的应用模式、技术挑战与部署路径，并探讨了从对话式交互到自主控制的关键转变。其价值在于为智能交通系统研究者提供了LLM技术落地的路线图，并指出了可靠性、实时性与安全性等核心问题。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609733+00:00"
+}

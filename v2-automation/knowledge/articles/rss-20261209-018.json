@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-018",
+  "title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.12016",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948618+00:00",
+  "collected_at": "2026-12-09T17:41:30.948618+00:00",
+  "summary": "该论文探讨离线强化学习（Offline RL）中智能体仅凭观测日志无法识别自身动作的因果效应这一根本问题。作者指出，由于日志中缺乏动作与结果之间的干预信息，智能体难以区分相关性与因果性，从而影响策略学习。研究通过理论分析和实验验证了这一局限性，并讨论了可能的缓解方向。该工作对离线RL的可靠部署和因果推理在强化学习中的应用具有重要警示价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609730+00:00"
+}

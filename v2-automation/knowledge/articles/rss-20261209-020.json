@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-020",
+  "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.12051",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948627+00:00",
+  "collected_at": "2026-12-09T17:41:30.948627+00:00",
+  "summary": "HybridSR 提出了一种混合方法，将搜索式符号回归与神经网络引导相结合，以提高符号回归的效率和准确性。该方法利用神经网络学习搜索过程中的启发式信息，从而更有效地指导符号表达式的搜索空间探索。实验表明，HybridSR 在多个基准数据集上优于传统搜索式符号回归方法，同时保持了结果的可解释性。该工作为符号回归领域提供了一种高效且可扩展的新范式。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609736+00:00"
+}

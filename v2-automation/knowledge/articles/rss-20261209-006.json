@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261209-006",
+  "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11826",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948556+00:00",
+  "collected_at": "2026-12-09T17:41:30.948556+00:00",
+  "summary": "该论文提出正交缩放（Orthogonal Scaling）概念，在YPipe全栈神经符号AI平台中，使用0.8B小语言模型在安全护栏任务上超越70B-671B大模型。核心价值在于证明通过神经符号架构和任务专用设计，小模型可在特定安全场景实现更优性能，挑战了模型规模至上的传统认知，为高效安全AI部署提供新思路。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "llm",
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609687+00:00"
+}

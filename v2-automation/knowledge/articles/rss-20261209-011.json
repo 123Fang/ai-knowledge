@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-011",
+  "title": "Debugging Tools for Reward Misalignment",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11961",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948582+00:00",
+  "collected_at": "2026-12-09T17:41:30.948582+00:00",
+  "summary": "该论文针对强化学习（RL）和基于人类反馈的强化学习（RLHF）中奖励错位问题，提出了调试工具集。这些工具帮助开发者诊断奖励函数与预期目标不一致的原因，提升模型对齐的可靠性和可解释性。核心价值在于提供系统化的调试方法，降低奖励设计中的试错成本，对LLM对齐和智能体训练具有实用意义。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609708+00:00"
+}

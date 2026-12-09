@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-015",
+  "title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11986",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948602+00:00",
+  "collected_at": "2026-12-09T17:41:30.948602+00:00",
+  "summary": "该论文提出一个名为AI Construct Lexis的网络框架，系统梳理了AI评估中使用的构念（constructs）及其对应的测量工具，旨在解决评估指标与理论构念之间映射不清的问题。其核心价值在于为AI评估提供结构化的概念基础，帮助研究者更清晰地选择、比较和设计评估方法，提升评估的效度和可解释性。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609721+00:00"
+}

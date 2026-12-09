@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-013",
+  "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11970",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948591+00:00",
+  "collected_at": "2026-12-09T17:41:30.948591+00:00",
+  "summary": "该论文针对接触世界模型（Contact World Models）提出了一种反事实评估与校准方法，通过对比不同接触决策下的未来状态来量化模型预测的可靠性，并设计校准机制减少预测偏差。核心价值在于提升机器人在接触密集型任务中世界模型的预测准确性与决策安全性，为基于模型的强化学习提供更可信的评估框架。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609715+00:00"
+}

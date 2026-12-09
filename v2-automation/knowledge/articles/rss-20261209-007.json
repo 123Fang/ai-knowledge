@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261209-007",
+  "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11856",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948561+00:00",
+  "collected_at": "2026-12-09T17:41:30.948561+00:00",
+  "summary": "该论文提出了一种结合宪法式约束、多阶递归自我改进、任意时间有效的统计门控以及沙箱化元优化的框架，旨在安全可控地实现AI系统的持续自我提升。其核心价值在于通过统计门控确保改进过程在任意时刻都具有有效性，并利用沙箱隔离降低元优化风险，为构建可靠的自改进AI系统提供了新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609690+00:00"
+}

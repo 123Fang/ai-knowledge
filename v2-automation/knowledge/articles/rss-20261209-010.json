@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-010",
+  "title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11933",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948578+00:00",
+  "collected_at": "2026-12-09T17:41:30.948578+00:00",
+  "summary": "该论文提出 NeuralOS，一种通过确定性重放实现权重程序精确移除的方法。其核心在于利用确定性重放机制，确保在神经网络中移除特定权重程序时不会影响其他功能，从而实现精确且可验证的移除。该技术有望提升模型的可维护性、安全性和合规性，例如在需要删除特定知识或后门时提供可靠手段。",
+  "score": 7,
+  "tags": [
+    "security",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609700+00:00"
+}

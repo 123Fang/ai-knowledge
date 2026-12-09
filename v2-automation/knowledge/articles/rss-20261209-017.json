@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261209-017",
+  "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.12011",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948613+00:00",
+  "collected_at": "2026-12-09T17:41:30.948613+00:00",
+  "summary": "该论文提出了一种名为层次化能力诊断（Hierarchical Capability Diagnosis）的无阈值方法，用于从单张图像评估多模态大语言模型（MLLMs）的能力。该方法通过层次化分解任务并设计诊断指标，避免了传统评估中对固定阈值的依赖，从而更细粒度地揭示模型在不同能力维度上的表现。其价值在于提供了一种更灵活、可解释的评估框架，有助于指导多模态模型的改进与选型。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "vision",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609727+00:00"
+}

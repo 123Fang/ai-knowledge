@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261209-004",
+  "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.11771",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948539+00:00",
+  "collected_at": "2026-12-09T17:41:30.948539+00:00",
+  "summary": "该论文针对硬件模型检查中的IC3算法，利用LLM智能体分解IC3卡住的原因，以提升验证效率。核心价值在于将LLM智能体引入形式化验证领域，通过分解失败原因来指导IC3的改进，为硬件模型检查提供新思路。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609680+00:00"
+}

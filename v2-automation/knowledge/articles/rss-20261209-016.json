@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261209-016",
+  "title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.12003",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-09T17:41:30.948607+00:00",
+  "collected_at": "2026-12-09T17:41:30.948607+00:00",
+  "summary": "该论文提出Laminar，一种基于组织嵌入场的生物查询框架，旨在实现任意尺度下的生物数据查询。通过将组织样本映射到连续嵌入空间，Laminar支持跨尺度（从分子到组织）的灵活查询与分析。其核心价值在于为生物信息学提供统一的查询接口，有望推动多尺度生物数据的整合与探索。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-09T17:42:06.609724+00:00"
+}
