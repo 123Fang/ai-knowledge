@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261210-014",
+  "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13974",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-10T19:18:43.652387+00:00",
+  "collected_at": "2026-12-10T19:18:43.652387+00:00",
+  "summary": "该论文提出了一种基于来源追踪的验证方法，用于AI智能体在需要二次检查时选择最可靠的验证来源。通过分析信息或工具调用的来源可信度，引导智能体进行高效且准确的验证，从而提升决策的可靠性。该方法有望减少错误传播，增强智能体在复杂任务中的安全性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "security",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327883+00:00"
+}

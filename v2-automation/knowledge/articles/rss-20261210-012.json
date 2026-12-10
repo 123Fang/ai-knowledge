@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261210-012",
+  "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13959",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-10T19:18:43.652382+00:00",
+  "collected_at": "2026-12-10T19:18:43.652382+00:00",
+  "summary": "该论文提出 DTLPAC，一种用于可扩展决策理论逻辑编程的算术电路方法。它将决策理论逻辑程序编译为算术电路，从而支持对大规模概率逻辑程序进行精确且高效的推理。核心价值在于结合了逻辑编程的表达能力与算术电路的可扩展性，为不确定性下的决策问题提供了新的计算框架。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327879+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261210-020",
+  "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14093",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-10T19:18:43.652403+00:00",
+  "collected_at": "2026-12-10T19:18:43.652403+00:00",
+  "summary": "该论文提出在PostgreSQL中实现受治理的智能体记忆系统，超越传统图RAG，引入连续时间衰减信号、概念覆盖层和自我审计本体。核心价值在于为LLM智能体提供持久、可治理且能动态演化的记忆机制，增强长期交互中的一致性与可靠性。",
+  "score": 8,
+  "tags": [
+    "agent",
+    "rag",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327895+00:00"
+}

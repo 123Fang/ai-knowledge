@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261210-017",
+  "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.14034",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-10T19:18:43.652395+00:00",
+  "collected_at": "2026-12-10T19:18:43.652395+00:00",
+  "summary": "ParetoPush 提出一种方法，用于扩展搜索智能体在准确率与效率之间的帕累托前沿，超越其自然 rollout 所能达到的边界。该方法通过优化搜索策略或训练过程，在保持或提升准确率的同时显著降低计算开销，从而获得更优的权衡。这项工作对于提升搜索智能体的实际部署价值具有重要意义，尤其适用于需要高效推理的场景。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327889+00:00"
+}

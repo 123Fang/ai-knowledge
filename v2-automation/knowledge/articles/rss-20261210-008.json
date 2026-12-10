@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261210-008",
+  "title": "Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.13878",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-10T19:18:43.652370+00:00",
+  "collected_at": "2026-12-10T19:18:43.652370+00:00",
+  "summary": "该论文提出Myla系统，旨在在资源受限的硬件上最大化混合专家（MoE）模型的推理吞吐量。通过优化专家调度、内存管理和计算重叠，Myla显著降低了MoE推理的延迟和内存开销，使大模型能在边缘设备或低配GPU上高效运行。其价值在于为MoE模型在资源受限场景的部署提供了实用方案，推动了高效推理技术的发展。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327871+00:00"
+}

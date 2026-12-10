@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261210-003",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-10T19:18:43.321401+00:00",
+  "collected_at": "2026-12-10T19:18:43.321401+00:00",
+  "summary": "该文章讨论了限制大型语言模型（LLM）用于密码学研究的问题，认为这种限制不利于学术自由和技术进步。作者主张密码学研究者应能自由使用LLM作为辅助工具，以提升研究效率并探索新的攻击与防御方法。文章强调了开放研究环境对密码学领域创新的重要性，并批评了过度限制LLM使用的政策。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-10T19:19:17.327856+00:00"
+}
