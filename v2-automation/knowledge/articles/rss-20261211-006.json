@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-006",
+  "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15820",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735936+00:00",
+  "collected_at": "2026-12-11T20:32:07.735936+00:00",
+  "summary": "该内容探讨了 AI 进入主流阶段的规模化趋势，以及生成式 AI 的崛起，分析了模型规模扩展带来的能力跃升与产业影响。文章从宏观视角梳理了从规模化训练到生成式应用的演进路径，对理解当前 AI 技术发展方向具有参考价值。由于描述信息有限，具体技术细节和实验数据无法确认。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996944+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-004",
+  "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15677",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735920+00:00",
+  "collected_at": "2026-12-11T20:32:07.735920+00:00",
+  "summary": "该论文研究多目标布尔优化问题（MOBO），提出偏好引导算法以高效逼近帕累托最优解。通过引入决策者偏好信息，算法能够聚焦于感兴趣的区域，减少计算开销并提升解的质量。该工作为多目标优化与布尔可满足性问题的交叉领域提供了新思路，具有理论价值和实际应用潜力。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996938+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-015",
+  "title": "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15994",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735979+00:00",
+  "collected_at": "2026-12-11T20:32:07.735979+00:00",
+  "summary": "该论文提出利用先修关系图（prerequisite graphs）在自动生成的课程本体上实现更短的冷启动放置（cold-start placement），即帮助学习者快速定位适合其当前水平的学习起点。核心方法通过构建课程概念间的依赖图，结合学习者已有知识进行推理，从而减少初始评估所需的问题数量。该工作对自适应学习系统和智能教育平台具有实用价值，能够提升个性化学习路径推荐的效率。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996971+00:00"
+}

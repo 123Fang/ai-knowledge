@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261211-017",
+  "title": "ExperienceReaderBench: Diagnosing Whether Language Models Can Apply Supplied Experience",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.16090",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735988+00:00",
+  "collected_at": "2026-12-11T20:32:07.735988+00:00",
+  "summary": "该论文提出 ExperienceReaderBench，一个用于诊断语言模型能否有效应用所提供经验的基准测试。它系统评估模型在给定经验后能否正确理解并迁移到新任务，填补了经验应用能力评估的空白。该工作有助于揭示模型在经验利用上的局限，为改进提示工程和上下文学习提供依据。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "prompt-engineering",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996977+00:00"
+}

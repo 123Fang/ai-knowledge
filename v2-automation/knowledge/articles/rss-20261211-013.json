@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-013",
+  "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15956",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735969+00:00",
+  "collected_at": "2026-12-11T20:32:07.735969+00:00",
+  "summary": "该论文探讨了答案正确性是否等同于知识掌握的问题，提出利用LLM辅助代码标注进行知识诊断的方法。核心价值在于区分表面正确与深层理解，为教育评估和LLM能力分析提供新视角。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996965+00:00"
+}

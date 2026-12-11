@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-018",
+  "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.16098",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735992+00:00",
+  "collected_at": "2026-12-11T20:32:07.735992+00:00",
+  "summary": "该论文提出CUPA方法，利用大语言模型生成反事实用户画像，以直接提升学习（direct uplift learning）的方式优化广告主返利分配。核心价值在于将LLM的推理能力引入因果推断中的反事实估计，避免传统方法对实验数据的强依赖，提升返利策略的精准性和泛化能力。该方法为广告投放中的资源分配提供了新的技术路径，兼具理论创新与落地潜力。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996980+00:00"
+}

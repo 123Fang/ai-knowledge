@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261211-019",
+  "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.16120",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735997+00:00",
+  "collected_at": "2026-12-11T20:32:07.735997+00:00",
+  "summary": "EpiParamAgent 是一个基于 LLM 的智能体系统，旨在自动化流行病学参数的系统综述流程，解决传统人工综述耗时且易出错的问题。该系统可能结合多智能体协作、工具调用和检索增强生成等技术，从文献中自动提取、整合和验证流行病学参数。其核心价值在于提升系统综述的效率和可重复性，为公共卫生决策提供更及时的数据支持。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use",
+    "rag",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996983+00:00"
+}

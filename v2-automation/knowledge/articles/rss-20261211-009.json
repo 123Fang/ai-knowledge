@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261211-009",
+  "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15896",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735951+00:00",
+  "collected_at": "2026-12-11T20:32:07.735951+00:00",
+  "summary": "该论文研究多智能体辩论（Multi-Agent Debate）在认知不确定性下的表现，指出传统辩论可能因证据聚合不当而崩溃，并提出基于证据聚合的新框架以提升辩论的鲁棒性和决策质量。核心价值在于为多智能体协作推理提供更可靠的不确定性处理机制，对提升LLM多智能体系统的实际部署效果有重要意义。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996953+00:00"
+}

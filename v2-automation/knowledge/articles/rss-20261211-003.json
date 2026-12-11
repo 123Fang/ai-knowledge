@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261211-003",
+  "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15631",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735914+00:00",
+  "collected_at": "2026-12-11T20:32:07.735914+00:00",
+  "summary": "该论文提出Qwen-SVG，一种基于纯代码表示的统一视觉-语言-音频生成框架。通过将多模态信息编码为统一的代码序列，模型能够在一个自回归架构中同时处理图像、文本和音频的生成任务。该方法简化了多模态生成的流程，避免了复杂的模态特定设计，展示了代码表示在多模态统一建模中的潜力。其价值在于为跨模态生成提供了一种简洁且可扩展的新思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "audio",
+    "llm",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996935+00:00"
+}

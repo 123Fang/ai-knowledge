@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-005",
+  "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15697",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735930+00:00",
+  "collected_at": "2026-12-11T20:32:07.735930+00:00",
+  "summary": "该论文提出在架构层面进行 Harness 与模型的协同设计，通过可编程的潜在上下文（Programmable Latent Context）机制，让外部框架能够以结构化方式操控和注入模型的内部表示，而非仅依赖文本提示。这一方法旨在弥合智能体框架与底层大模型之间的接口鸿沟，提升任务适配的灵活性与效率。其价值在于为 agent 系统与 LLM 的深度耦合提供了新的设计范式，可能推动更高效的推理与工具调用架构。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996941+00:00"
+}

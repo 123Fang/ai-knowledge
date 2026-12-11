@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-001",
+  "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15599",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735861+00:00",
+  "collected_at": "2026-12-11T20:32:07.735861+00:00",
+  "summary": "该论文探讨生成式AI简历筛选的审计研究中，评估结果是否因设计选择（如提示设计、模型选择、数据集构建）而产生偏差。通过系统分析多种审计研究设计，揭示了评估结论对设计参数的敏感性，并提出了减少偏差的方法论建议。该工作对AI公平性评估的可靠性和可复现性具有重要价值，提醒研究者和实践者审慎解读审计结果。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996915+00:00"
+}

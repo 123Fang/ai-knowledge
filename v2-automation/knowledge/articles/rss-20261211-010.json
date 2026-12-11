@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261211-010",
+  "title": "Agentic Skill Attribution via Causal Graph Discovery",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.15898",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.735955+00:00",
+  "collected_at": "2026-12-11T20:32:07.735955+00:00",
+  "summary": "该论文提出了一种基于因果图发现的方法，用于将智能体的整体表现归因到其内部技能或组件上。通过从智能体的交互数据中学习因果结构，该方法能够识别哪些技能对任务成功或失败有因果贡献，从而提升智能体系统的可解释性和调试效率。这项工作为智能体评估和优化提供了新的因果视角，有助于构建更可靠、可问责的AI智能体。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996957+00:00"
+}

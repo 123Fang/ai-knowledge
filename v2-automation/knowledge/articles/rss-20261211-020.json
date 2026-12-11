@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261211-020",
+  "title": "A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.16149",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-11T20:32:07.736001+00:00",
+  "collected_at": "2026-12-11T20:32:07.736001+00:00",
+  "summary": "该论文提出了一种基于图尔敏论证模型的知识图谱框架，用于解决地质学中的不适定问题（ill-posed problems），并通过受控实验评估其有效性。框架将地质论证的结构化知识表示为图，支持推理与决策。实验结果表明该方法在提升问题求解的准确性和可解释性方面具有价值，为地质领域的知识工程与AI推理结合提供了新思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-11T20:32:42.996985+00:00"
+}
