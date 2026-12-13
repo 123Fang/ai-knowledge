@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-007",
+  "title": "Phonon TTS now speaks 15 languages",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/phonon-15-languages",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T18:53:19.740863+00:00",
+  "collected_at": "2026-12-13T18:53:19.740863+00:00",
+  "summary": "Phonon TTS 是 Hugging Face 博客介绍的一个文本转语音系统，现已支持 15 种语言。该更新显著扩展了其多语言语音合成能力，使开发者能够为全球用户构建更自然的语音交互应用。对于需要多语言 TTS 的 AI 应用场景，这一进展提供了更广泛的语言覆盖和实用价值。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T18:53:51.941293+00:00"
+}

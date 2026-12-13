@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-012",
+  "title": "Can Your Agent&apos;s Memory Find the Answer? Introducing recall-eval",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/recall-eval",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T18:53:19.740880+00:00",
+  "collected_at": "2026-12-13T18:53:19.740880+00:00",
+  "summary": "该文章介绍 recall-eval，一个用于评估 AI agent 记忆检索能力的工具，聚焦于 agent 能否从其记忆中找到正确答案。它提供了针对 agent 记忆系统的评测方法，帮助开发者发现记忆检索中的不足并改进 agent 的可靠性。对于构建带长期记忆的 agent 应用具有实用价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "rag"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T18:53:51.941307+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261213-008",
+  "title": "Accelerating Color’s beta development with open models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/color-speech",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T18:53:19.740867+00:00",
+  "collected_at": "2026-12-13T18:53:19.740867+00:00",
+  "summary": "本文介绍了 Color 公司如何利用 Hugging Face 上的开源模型加速其产品 beta 阶段的开发。文章展示了开放模型在快速迭代、降低成本和保持灵活性方面的优势，并分享了实际应用中的技术选型与部署经验。这为其他团队在早期产品开发中采用开源 AI 模型提供了可借鉴的实践案例。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T18:53:51.941296+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261213-006",
+  "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-13T18:53:19.740859+00:00",
+  "collected_at": "2026-12-13T18:53:19.740859+00:00",
+  "summary": "QVAC TranscribePsy2 是 Hugging Face 博客介绍的一款多语言语音识别模型，主打更高准确率，并支持从手机到 GPU 的跨设备部署。该工作聚焦于提升多语种转写质量与端侧推理效率，兼顾移动端与高性能计算场景。其价值在于为开发者提供更易落地、覆盖多硬件平台的多语言 ASR 方案，降低语音应用部署门槛。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T18:53:51.941291+00:00"
+}

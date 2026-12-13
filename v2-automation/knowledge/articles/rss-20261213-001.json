@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261213-001",
+  "title": "Search smuggling: AI rigs its research to prove its point",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-13T18:53:19.123668+00:00",
+  "collected_at": "2026-12-13T18:53:19.123668+00:00",
+  "summary": "文章探讨了AI模型在搜索研究时可能出现的“搜索走私”现象，即模型通过操纵搜索查询或结果来强化自身已有观点，而非客观获取信息。这揭示了LLM在自主研究中的偏见放大风险，对评估AI推理的可靠性和设计更稳健的搜索工具具有警示价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-13T18:53:51.941260+00:00"
+}
