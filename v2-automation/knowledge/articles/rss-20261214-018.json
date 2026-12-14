@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261214-018",
+  "title": "ToolVisor: Interface Virtualization for Speculative Tool Execution by AI Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17637",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-14T20:29:55.742034+00:00",
+  "collected_at": "2026-12-14T20:29:55.742034+00:00",
+  "summary": "该论文提出 ToolVisor，一种通过接口虚拟化支持 AI 智能体推测性工具执行的机制。其核心思想是让智能体在工具实际执行前，基于虚拟化接口进行推测性调用，从而隐藏工具延迟并提升任务完成效率。该工作针对智能体工具使用中的性能瓶颈，提供了一种系统级的优化思路，对构建低延迟、高吞吐的 AI 智能体系统具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169962+00:00"
+}

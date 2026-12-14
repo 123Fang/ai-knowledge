@@ -1,0 +1,21 @@
+{
+  "id": "rss-20261214-012",
+  "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17453",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-14T20:29:55.742012+00:00",
+  "collected_at": "2026-12-14T20:29:55.742012+00:00",
+  "summary": "该论文提出 OmniMemory，一种面向长时程交互助手的统一全模态记忆框架，旨在整合视觉、音频、文本等多模态信息，以支持长期对话中的记忆检索与推理。其核心价值在于解决现有记忆系统在多模态融合与长程依赖上的不足，为构建更连贯、上下文感知的交互式 AI 助手提供技术基础。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "vision",
+    "audio",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169948+00:00"
+}

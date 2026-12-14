@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261214-007",
+  "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17422",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-14T20:29:55.741993+00:00",
+  "collected_at": "2026-12-14T20:29:55.741993+00:00",
+  "summary": "该论文针对工程标准领域的检索增强生成（RAG）系统，提出将“答案正确性”与“证据来源可追溯性”两个维度解耦评估的方法。研究指出仅看最终答案准确率会掩盖模型引用错误或无关证据的问题，因此需要分别度量答案质量与证据溯源质量。该工作为高可靠性工程场景下的RAG评估提供了更细粒度的诊断框架，有助于发现检索与生成环节的独立失效模式。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169933+00:00"
+}

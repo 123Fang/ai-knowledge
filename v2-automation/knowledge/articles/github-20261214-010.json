@@ -1,0 +1,19 @@
+{
+  "id": "github-20261214-010",
+  "title": "gethrbr/harbor",
+  "source": "github",
+  "source_url": "https://github.com/gethrbr/harbor",
+  "author": "gethrbr",
+  "published_at": "2026-12-14T14:29:01Z",
+  "collected_at": "2026-12-14T20:29:53.953876+00:00",
+  "summary": "Harbor 是一个为 AI 编程代理提供记忆与防护栏的开源项目，旨在增强编码代理的上下文保持能力和行为安全性。它通过记忆机制帮助代理跨会话保留关键信息，并利用防护栏约束代理的输出与操作，降低错误风险。该项目对于构建更可靠、可控的 AI 编码助手具有实用价值，适合关注代理工程化的开发者参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "code-generation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169897+00:00"
+}

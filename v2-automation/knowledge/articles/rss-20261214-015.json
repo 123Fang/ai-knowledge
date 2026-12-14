@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261214-015",
+  "title": "Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.17521",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-14T20:29:55.742024+00:00",
+  "collected_at": "2026-12-14T20:29:55.742024+00:00",
+  "summary": "该论文利用大语言模型分析法官的书面意见和口头辩论录音，预测上诉法院的判决结果。研究结合文本与语音特征，探索了多模态LLM在法律预测中的应用，为司法决策分析提供了新方法。其价值在于展示了LLM在专业领域预测任务中的潜力，并强调了语音信息的重要性。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "audio",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169955+00:00"
+}

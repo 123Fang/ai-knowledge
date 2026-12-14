@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261214-003",
+  "title": "AI is writing the equivalent of the public internet every 15 days",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-14T20:29:55.541727+00:00",
+  "collected_at": "2026-12-14T20:29:55.541727+00:00",
+  "summary": "该内容指出 AI 生成文本的规模已达到每 15 天相当于整个公共互联网的体量，凸显了 LLM 内容生产的爆炸式增长。这一观察对评估训练数据污染、内容真实性验证以及 AI 生成内容的治理具有重要参考价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-14T20:30:27.169921+00:00"
+}
