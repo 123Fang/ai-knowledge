@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-011",
-  "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+  "title": "Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19277",
+  "source_url": "https://arxiv.org/abs/2612.23208",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707995+00:00",
-  "collected_at": "2026-12-16T00:04:08.707995+00:00",
-  "summary": "该论文提出“恢复性集群”（Restorative Swarming）框架，用于分解和修复LLM智能体网络中的行为异常。通过将行为康复分解为多个子任务并在智能体间协同执行，该方法提升了多智能体系统的鲁棒性和可恢复性。其价值在于为LLM智能体网络的故障诊断与行为矫正提供了系统化的分解思路。",
-  "score": 6,
+  "published_at": "2026-12-16T15:08:06.369314+00:00",
+  "collected_at": "2026-12-16T15:08:06.369314+00:00",
+  "summary": "该论文研究了压缩树集成模型在回顾性欺诈审查中的评估问题，指出全局保真度指标会掩盖队列流失（queue churn）现象，即模型压缩后虽然整体预测一致，但具体样本的预测结果发生改变。作者提出需要更细粒度的评估方法来检测这种局部不稳定性，对欺诈审查等高风险场景下的模型压缩部署具有重要警示价值。",
+  "score": 7,
   "tags": [
-    "multi-agent",
-    "llm",
-    "agent",
-    "evaluation"
+    "evaluation",
+    "deployment"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514176+00:00"
+  "updated_at": "2026-12-16T15:08:41.802239+00:00"
 }

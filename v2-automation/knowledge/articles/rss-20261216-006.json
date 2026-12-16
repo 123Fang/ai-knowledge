@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-006",
-  "title": "Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations",
+  "title": "Contractible Industrial AI: Evidence and Conditional Adoption",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19215",
+  "source_url": "https://arxiv.org/abs/2612.23011",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707979+00:00",
-  "collected_at": "2026-12-16T00:04:08.707979+00:00",
-  "summary": "该论文开发并实证评估了一个基于大语言模型（LLM）的大学数学入学考试阅卷辅助系统。系统利用LLM对考生答卷进行自动分析与评分建议，旨在提升阅卷效率与一致性。研究通过实证评估验证了系统在数学考试场景下的有效性，为LLM在教育评估领域的落地提供了参考。",
+  "published_at": "2026-12-16T15:08:06.369291+00:00",
+  "collected_at": "2026-12-16T15:08:06.369291+00:00",
+  "summary": "该论文探讨工业AI的可契约化（Contractible Industrial AI）问题，结合实证证据分析其可行性，并提出条件性采纳框架。核心价值在于为工业场景中AI系统的责任界定、合同设计与风险控制提供理论依据和决策参考，有助于推动AI在工业领域的可信落地。",
   "score": 6,
   "tags": [
-    "llm",
+    "deployment",
     "evaluation",
-    "deployment"
+    "security"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514166+00:00"
+  "updated_at": "2026-12-16T15:08:41.802220+00:00"
 }

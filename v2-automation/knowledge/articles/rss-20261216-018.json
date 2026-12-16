@@ -1,20 +1,17 @@
 {
   "id": "rss-20261216-018",
-  "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+  "title": "Non-Deterministic Planning with Axioms",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19411",
+  "source_url": "https://arxiv.org/abs/2612.23362",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708017+00:00",
-  "collected_at": "2026-12-16T00:04:08.708017+00:00",
-  "summary": "该论文关注强化学习后训练（RL post-training）的系统成本问题，超越传统的奖励曲线视角，对训练过程中的系统开销进行画像分析与预测。其核心价值在于帮助研究者和工程师理解RL后训练的算力、时间等系统成本构成，并为成本预测与资源规划提供方法支持。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369346+00:00",
+  "collected_at": "2026-12-16T15:08:06.369346+00:00",
+  "summary": "该论文研究在非确定性规划中引入公理（axioms）的问题，公理常用于表示派生谓词和背景知识。作者可能提出了扩展的规划算法或形式化框架，以处理公理带来的推理复杂性和非确定性分支。这项工作对自动规划领域有理论贡献，有助于提升规划系统在复杂知识表示下的表达能力与求解效率。",
+  "score": 6,
   "tags": [
-    "llm",
-    "fine-tuning",
-    "evaluation",
-    "deployment"
+    "reasoning"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514191+00:00"
+  "updated_at": "2026-12-16T15:08:41.802260+00:00"
 }

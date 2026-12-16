@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-002",
-  "title": "The Last Mile of Model Safety: Targeted Model Repair",
+  "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19057",
+  "source_url": "https://arxiv.org/abs/2612.22969",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707957+00:00",
-  "collected_at": "2026-12-16T00:04:08.707957+00:00",
-  "summary": "该论文聚焦于模型安全部署的“最后一公里”问题，提出针对性的模型修复方法，旨在对已训练模型进行局部、定向的安全缺陷修正，而非从头重训或全局微调。其核心价值在于以较低成本提升模型在特定风险场景下的安全性，为模型上线前的安全加固提供实用路径。",
+  "published_at": "2026-12-16T15:08:06.369262+00:00",
+  "collected_at": "2026-12-16T15:08:06.369262+00:00",
+  "summary": "该论文提出 SkillRefiner，一种从历史智能体轨迹中离线提炼和优化技能的方法。它通过分析智能体执行过程中的成功与失败记录，自动归纳可复用的技能模式，从而提升智能体在后续任务中的表现。该方法无需在线交互，降低了训练成本，为智能体技能库的构建与持续改进提供了实用方案。",
   "score": 7,
   "tags": [
+    "agent",
     "llm",
-    "security",
-    "fine-tuning",
-    "deployment"
+    "reasoning"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514156+00:00"
+  "updated_at": "2026-12-16T15:08:41.802205+00:00"
 }

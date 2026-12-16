@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-001",
-  "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+  "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19048",
+  "source_url": "https://arxiv.org/abs/2612.22966",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707919+00:00",
-  "collected_at": "2026-12-16T00:04:08.707919+00:00",
-  "summary": "该论文探讨了大型语言模型在数学推理中表现出的文化偏见与数值脆弱性之间的混淆问题，旨在将文化偏见从数值脆弱性中分离出来。研究通过设计实验来区分模型在数学推理中因文化背景（如语言、教育体系）导致的偏差与因数值表示或计算能力不足导致的错误。这项工作有助于更准确地评估LLM的数学推理能力，并为减少偏见、提升鲁棒性提供见解。",
+  "published_at": "2026-12-16T15:08:06.369232+00:00",
+  "collected_at": "2026-12-16T15:08:06.369232+00:00",
+  "summary": "该论文提出了一种由LLM驱动的证据约束多智能体框架，用于可审计的机械设计，并集成了闭环设计-分析验证机制。框架通过多智能体协作和证据约束确保设计决策的可追溯性与可靠性，同时利用闭环验证迭代优化设计方案。其核心价值在于将LLM推理能力与工程验证流程结合，提升了机械设计过程的自动化水平和审计透明度。",
   "score": 7,
   "tags": [
+    "multi-agent",
     "llm",
     "reasoning",
     "evaluation"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514139+00:00"
+  "updated_at": "2026-12-16T15:08:41.802189+00:00"
 }

@@ -1,20 +1,19 @@
 {
   "id": "rss-20261216-003",
-  "title": "CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?",
+  "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19067",
+  "source_url": "https://arxiv.org/abs/2612.22981",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707964+00:00",
-  "collected_at": "2026-12-16T00:04:08.707964+00:00",
-  "summary": "该论文提出 CloudGym，一个用于评估 AI 智能体管理共享云基础设施能力的基准环境。它聚焦多智能体在共享资源约束下的协调、调度与冲突处理，填补了现有智能体评测多集中于单任务场景的空白。其价值在于为云运维自动化中的智能体能力提供可复现的量化评估手段。",
+  "published_at": "2026-12-16T15:08:06.369270+00:00",
+  "collected_at": "2026-12-16T15:08:06.369270+00:00",
+  "summary": "该论文提出将智能体的目标达成（What Agents Achieve）与其感知和行动方式（How They See and Act）解耦的框架，旨在提升智能体系统的模块化与泛化能力。核心价值在于分离任务目标与底层感知-行动策略，使智能体能够更灵活地适应不同环境与任务，并为评估和设计提供更清晰的结构。",
   "score": 7,
   "tags": [
     "agent",
-    "multi-agent",
-    "evaluation",
-    "deployment"
+    "reasoning",
+    "evaluation"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514159+00:00"
+  "updated_at": "2026-12-16T15:08:41.802210+00:00"
 }

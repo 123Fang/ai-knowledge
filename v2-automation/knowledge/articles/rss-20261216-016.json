@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-016",
-  "title": "ExTENDS: Empowering Domain Experts to Build Personalized AI Proxies for Asynchronous Patient Care",
+  "title": "Seeing Between the Lines: Measuring Visual Similarity from Text Alone",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19399",
+  "source_url": "https://arxiv.org/abs/2612.23330",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708010+00:00",
-  "collected_at": "2026-12-16T00:04:08.708010+00:00",
-  "summary": "ExTENDS 提出了一种让领域专家构建个性化 AI 代理的方法，用于异步患者护理。该系统使专家能够定制 AI 代理以处理患者咨询，提升护理效率与个性化。该工作展示了如何将专家知识融入 AI 代理，具有在医疗场景中部署的潜力。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369338+00:00",
+  "collected_at": "2026-12-16T15:08:06.369338+00:00",
+  "summary": "该论文提出一种仅从文本描述中测量视觉相似性的方法，旨在解决缺乏图像数据时评估视觉相似度的挑战。其核心价值在于为多模态任务提供了一种无需直接访问图像的相似性度量手段，可应用于文本到图像生成评估、跨模态检索等场景。",
+  "score": 6,
   "tags": [
-    "agent",
-    "llm",
-    "deployment"
+    "vision",
+    "evaluation",
+    "llm"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514187+00:00"
+  "updated_at": "2026-12-16T15:08:41.802254+00:00"
 }

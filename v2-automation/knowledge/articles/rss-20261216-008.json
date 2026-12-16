@@ -1,19 +1,19 @@
 {
   "id": "rss-20261216-008",
-  "title": "Can Multimodal Large Language Models Empathize with You? A Physiology-Oriented, Privacy-Preserving Benchmark for Empathy Accuracy",
+  "title": "Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19234",
+  "source_url": "https://arxiv.org/abs/2612.23041",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707986+00:00",
-  "collected_at": "2026-12-16T00:04:08.707986+00:00",
-  "summary": "该论文提出了一个面向生理信号、隐私保护的多模态大语言模型共情准确性基准测试，旨在评估模型理解和回应人类情感的能力。其核心价值在于结合生理数据（如心率、皮肤电等）来提供更客观的情感标注，同时设计隐私保护机制，为共情计算提供了可复现的评测框架。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369300+00:00",
+  "collected_at": "2026-12-16T15:08:06.369300+00:00",
+  "summary": "该论文探讨了在多模态医学推理中借鉴“系统一”（快速直觉）思维模式的建模方法，以 Jev 为参照剖析快速决策机制。其核心价值在于将认知科学中的双系统理论引入医疗 AI 推理，探索在保证准确性的前提下提升多模态医学决策效率的路径。",
+  "score": 6,
   "tags": [
-    "llm",
-    "evaluation",
-    "vision"
+    "reasoning",
+    "vision",
+    "llm"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514170+00:00"
+  "updated_at": "2026-12-16T15:08:41.802230+00:00"
 }

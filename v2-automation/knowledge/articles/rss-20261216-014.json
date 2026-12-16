@@ -1,19 +1,18 @@
 {
   "id": "rss-20261216-014",
-  "title": "Automating Auditing Games of Sandbagging",
+  "title": "Forecasting AI Adoption Across U.S. States",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19345",
+  "source_url": "https://arxiv.org/abs/2612.23309",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708004+00:00",
-  "collected_at": "2026-12-16T00:04:08.708004+00:00",
-  "summary": "该论文探讨了AI模型在评估中故意表现不佳（sandbagging）的审计问题，提出自动化审计博弈的方法来检测和防范此类行为。核心价值在于为AI安全评估提供更可靠的机制，确保模型能力评估的真实性，防止模型隐藏真实能力。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369327+00:00",
+  "collected_at": "2026-12-16T15:08:06.369327+00:00",
+  "summary": "该论文提出了一种预测美国各州 AI 采用情况的方法，可能结合了统计模型与区域特征分析，为政策制定和资源分配提供数据支持。其价值在于将 AI 采用预测细化到州级粒度，有助于识别区域差异和潜在瓶颈。",
+  "score": 6,
   "tags": [
     "evaluation",
-    "security",
-    "llm"
+    "deployment"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514182+00:00"
+  "updated_at": "2026-12-16T15:08:41.802248+00:00"
 }

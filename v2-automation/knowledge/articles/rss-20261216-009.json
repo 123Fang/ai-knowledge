@@ -1,18 +1,19 @@
 {
   "id": "rss-20261216-009",
-  "title": "Measuring Rare Events with LLM Judges: Challenges and Practical Mitigations",
+  "title": "Reasoning Without Generation: Constraint Solving with a Frozen Decision Model and a Symbolic Controller",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19275",
+  "source_url": "https://arxiv.org/abs/2612.23085",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707989+00:00",
-  "collected_at": "2026-12-16T00:04:08.707989+00:00",
-  "summary": "该论文探讨了使用 LLM 作为评判者（LLM Judges）来测量罕见事件时面临的统计与可靠性挑战，例如样本稀疏导致的估计偏差和方差问题。作者提出了若干实用缓解策略，帮助在低发生率场景下获得更稳健的评估结果。这项工作对依赖 LLM 自动评估的工程实践具有参考价值，尤其适用于安全、合规等罕见事件监测场景。",
+  "published_at": "2026-12-16T15:08:06.369305+00:00",
+  "collected_at": "2026-12-16T15:08:06.369305+00:00",
+  "summary": "该论文提出一种无需生成文本的推理框架：使用冻结的决策模型与符号控制器进行约束求解，将推理过程转化为约束满足问题。其核心价值在于绕过传统自回归生成，降低推理延迟与计算开销，同时保持决策的可靠性。该方法为LLM推理与符号方法的结合提供了新思路，适用于需要高效、可验证推理的场景。",
   "score": 7,
   "tags": [
+    "reasoning",
     "llm",
-    "evaluation"
+    "agent"
   ],
-  "audience": "intermediate",
+  "audience": "advanced",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514172+00:00"
+  "updated_at": "2026-12-16T15:08:41.802233+00:00"
 }

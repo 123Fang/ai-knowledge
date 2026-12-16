@@ -1,20 +1,18 @@
 {
   "id": "rss-20261216-020",
-  "title": "Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound",
+  "title": "From expert elicitation to computable scientific context for connected laboratories",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19414",
+  "source_url": "https://arxiv.org/abs/2612.23398",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708023+00:00",
-  "collected_at": "2026-12-16T00:04:08.708023+00:00",
-  "summary": "该论文探讨多智能体系统在何种情况下真正带来收益，指出天花板效应（任务性能接近上限时多智能体优势消失）、验证修复机制（通过验证和修复提升可靠性）以及安全拒绝混淆（安全拒绝行为可能掩盖多智能体协作的真实效果）。研究通过实验分析这些因素，为多智能体系统的评估与部署提供了更严谨的方法论，有助于避免对多智能体能力的过度乐观估计。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369357+00:00",
+  "collected_at": "2026-12-16T15:08:06.369357+00:00",
+  "summary": "该论文探讨了如何将专家知识获取过程转化为可计算的科学上下文，以支持互联实验室中的自动化推理与协作。其核心价值在于提出了一种从专家启发到机器可读知识表示的方法，使实验室系统能够理解和利用领域专家的隐性知识，从而提升科学实验的自动化与智能化水平。",
+  "score": 6,
   "tags": [
-    "multi-agent",
-    "evaluation",
-    "llm",
-    "reasoning"
+    "reasoning",
+    "agent"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514194+00:00"
+  "updated_at": "2026-12-16T15:08:41.802265+00:00"
 }

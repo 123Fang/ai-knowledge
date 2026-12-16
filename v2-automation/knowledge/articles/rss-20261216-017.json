@@ -1,18 +1,19 @@
 {
   "id": "rss-20261216-017",
-  "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+  "title": "Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19407",
+  "source_url": "https://arxiv.org/abs/2612.23360",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708014+00:00",
-  "collected_at": "2026-12-16T00:04:08.708014+00:00",
-  "summary": "该论文对冻结表征的冗余诊断方法进行了预注册的跨领域评估，系统比较了不同诊断指标在多个数据集和模型上的一致性。研究发现这些方法在特定条件下会达成一致，但存在一个共同的失效模式，揭示了当前冗余诊断的局限性。这项工作为表征分析工具的选择和可靠性评估提供了实证依据，并指出了未来改进的方向。",
-  "score": 7,
+  "published_at": "2026-12-16T15:08:06.369342+00:00",
+  "collected_at": "2026-12-16T15:08:06.369342+00:00",
+  "summary": "该论文探讨了AI写作反馈中“主动-建构”认知需求边界的定位问题，通过分析程序员在评估AI反馈时的分歧，揭示了不同开发者对反馈认知层次（主动vs.建构）的感知差异。研究有助于理解AI写作辅助工具中反馈设计的认知负荷与接受度，为优化AI反馈的提示工程和评估方法提供依据。",
+  "score": 6,
   "tags": [
+    "llm",
     "evaluation",
-    "llm"
+    "prompt-engineering"
   ],
   "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514188+00:00"
+  "updated_at": "2026-12-16T15:08:41.802257+00:00"
 }

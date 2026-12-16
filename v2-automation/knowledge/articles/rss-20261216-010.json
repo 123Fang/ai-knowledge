@@ -1,19 +1,20 @@
 {
   "id": "rss-20261216-010",
-  "title": "Continual evolution of TCR-pMHC binding prediction with a multi-agent virtual dry-wet loop",
+  "title": "Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19276",
+  "source_url": "https://arxiv.org/abs/2612.23123",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.707992+00:00",
-  "collected_at": "2026-12-16T00:04:08.707992+00:00",
-  "summary": "该论文提出一种多智能体虚拟干湿闭环框架，用于持续演化 TCR-pMHC 结合预测模型。通过将计算预测与湿实验反馈结合，系统能够迭代优化模型与实验设计，提升预测精度。其价值在于展示了多智能体协作在生物信息学与实验科学闭环中的可行性，为免疫治疗相关预测任务提供了可扩展的自动化范式。",
+  "published_at": "2026-12-16T15:08:06.369309+00:00",
+  "collected_at": "2026-12-16T15:08:06.369309+00:00",
+  "summary": "该论文研究了在混合偏好数据上训练的模型对潜意识启动（subliminal priming）的敏感性，发现这类模型更容易受到潜意识迁移（subliminal transfer）的影响。研究揭示了训练数据分布与模型对隐蔽提示的脆弱性之间的关系，为理解LLM的安全性和鲁棒性提供了新视角。",
   "score": 7,
   "tags": [
-    "multi-agent",
-    "agent",
+    "llm",
+    "security",
+    "fine-tuning",
     "evaluation"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514174+00:00"
+  "updated_at": "2026-12-16T15:08:41.802236+00:00"
 }

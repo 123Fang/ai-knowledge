@@ -1,18 +1,20 @@
 {
   "id": "rss-20261216-015",
-  "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+  "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
   "source": "rss:arXiv cs.AI",
-  "source_url": "https://arxiv.org/abs/2612.19368",
+  "source_url": "https://arxiv.org/abs/2612.23324",
   "author": "arXiv cs.AI",
-  "published_at": "2026-12-16T00:04:08.708007+00:00",
-  "collected_at": "2026-12-16T00:04:08.708007+00:00",
-  "summary": "该论文提出 ReCast，一种面向超低比特量化的误差补偿权重整形方法，通过在量化过程中对权重进行整形以补偿量化误差，从而在极低位宽下保持模型精度。其核心价值在于为 LLM 等大模型的高效压缩与部署提供新的量化优化思路，有助于降低推理显存与计算开销。",
+  "published_at": "2026-12-16T15:08:06.369334+00:00",
+  "collected_at": "2026-12-16T15:08:06.369334+00:00",
+  "summary": "该论文针对智能体间实时对话流量（Agent-to-Agent Traffic）的安全问题，提出了基于安全防护模型（Guard Models）的防护方法，并构建了一个多标签基准（Multi-Label Benchmark）用于评估实时智能体对话的安全性。其核心价值在于填补了多智能体交互场景下安全评估与防护的空白，为部署可靠的智能体系统提供了技术参考和评测工具。",
   "score": 7,
   "tags": [
-    "llm",
-    "deployment"
+    "agent",
+    "multi-agent",
+    "security",
+    "evaluation"
   ],
-  "audience": "advanced",
+  "audience": "intermediate",
   "status": "review",
-  "updated_at": "2026-12-16T00:04:43.514185+00:00"
+  "updated_at": "2026-12-16T15:08:41.802251+00:00"
 }
