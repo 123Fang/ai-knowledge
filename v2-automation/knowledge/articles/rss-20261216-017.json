@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-017",
+  "title": "When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19407",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.708014+00:00",
+  "collected_at": "2026-12-16T00:04:08.708014+00:00",
+  "summary": "该论文对冻结表征的冗余诊断方法进行了预注册的跨领域评估，系统比较了不同诊断指标在多个数据集和模型上的一致性。研究发现这些方法在特定条件下会达成一致，但存在一个共同的失效模式，揭示了当前冗余诊断的局限性。这项工作为表征分析工具的选择和可靠性评估提供了实证依据，并指出了未来改进的方向。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514188+00:00"
+}

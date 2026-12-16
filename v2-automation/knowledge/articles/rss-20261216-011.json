@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-011",
+  "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19277",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.707995+00:00",
+  "collected_at": "2026-12-16T00:04:08.707995+00:00",
+  "summary": "该论文提出“恢复性集群”（Restorative Swarming）框架，用于分解和修复LLM智能体网络中的行为异常。通过将行为康复分解为多个子任务并在智能体间协同执行，该方法提升了多智能体系统的鲁棒性和可恢复性。其价值在于为LLM智能体网络的故障诊断与行为矫正提供了系统化的分解思路。",
+  "score": 6,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "agent",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514176+00:00"
+}

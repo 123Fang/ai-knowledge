@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-002",
+  "title": "The Last Mile of Model Safety: Targeted Model Repair",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19057",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.707957+00:00",
+  "collected_at": "2026-12-16T00:04:08.707957+00:00",
+  "summary": "该论文聚焦于模型安全部署的“最后一公里”问题，提出针对性的模型修复方法，旨在对已训练模型进行局部、定向的安全缺陷修正，而非从头重训或全局微调。其核心价值在于以较低成本提升模型在特定风险场景下的安全性，为模型上线前的安全加固提供实用路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "fine-tuning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514156+00:00"
+}

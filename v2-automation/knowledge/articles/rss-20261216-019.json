@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261216-019",
+  "title": "Consolidating Specialized Drafters for Multi-Domain Speculative Decoding",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19412",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.708020+00:00",
+  "collected_at": "2026-12-16T00:04:08.708020+00:00",
+  "summary": "该论文提出一种整合多个领域专用草稿模型的方法，用于多领域推测解码（speculative decoding），旨在提升大语言模型在不同任务上的推理效率。通过合并或协调多个专用草稿模型，该方法能在保持生成质量的同时，提高跨领域场景下的解码加速比。其价值在于为推测解码的实际部署提供了一种可扩展的多领域适配方案，降低了维护多个独立草稿模型的成本。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514192+00:00"
+}

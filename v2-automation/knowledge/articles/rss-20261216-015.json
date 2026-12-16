@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261216-015",
+  "title": "ReCast: Error-Compensating Weight Shaping for Ultra-Low-Bit Quantization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19368",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.708007+00:00",
+  "collected_at": "2026-12-16T00:04:08.708007+00:00",
+  "summary": "该论文提出 ReCast，一种面向超低比特量化的误差补偿权重整形方法，通过在量化过程中对权重进行整形以补偿量化误差，从而在极低位宽下保持模型精度。其核心价值在于为 LLM 等大模型的高效压缩与部署提供新的量化优化思路，有助于降低推理显存与计算开销。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514185+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-018",
+  "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19411",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.708017+00:00",
+  "collected_at": "2026-12-16T00:04:08.708017+00:00",
+  "summary": "该论文关注强化学习后训练（RL post-training）的系统成本问题，超越传统的奖励曲线视角，对训练过程中的系统开销进行画像分析与预测。其核心价值在于帮助研究者和工程师理解RL后训练的算力、时间等系统成本构成，并为成本预测与资源规划提供方法支持。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514191+00:00"
+}

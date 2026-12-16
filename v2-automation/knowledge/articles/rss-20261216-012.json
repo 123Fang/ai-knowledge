@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261216-012",
+  "title": "Silent Miscompilation and Prompt Injection in LLM-Based Compiler Optimization: A Case Study",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.19294",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-16T00:04:08.707998+00:00",
+  "collected_at": "2026-12-16T00:04:08.707998+00:00",
+  "summary": "该论文通过案例研究揭示了基于LLM的编译器优化中存在的静默错误编译（silent miscompilation）和提示注入（prompt injection）风险。研究展示了攻击者如何通过精心构造的输入诱导LLM生成错误的优化代码，且错误可能难以察觉，从而对系统安全构成威胁。这项工作强调了在将LLM用于编译器优化等关键任务时，需要引入鲁棒性验证和安全防护机制，具有重要的安全警示价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "security",
+    "code-generation",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-16T00:04:43.514178+00:00"
+}
