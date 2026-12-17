@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-005",
+  "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25217",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864329+00:00",
+  "collected_at": "2026-12-17T10:49:04.864329+00:00",
+  "summary": "该论文提出AIDE，一种端到端的智能体AI框架，用于可拉伸电子器件的逆向结构设计。它利用智能体自主规划、工具调用和迭代优化，将设计需求自动转化为满足力学与电学性能的结构方案。该工作展示了智能体AI在工程逆向设计中的潜力，可显著减少人工试错并加速柔性电子器件的开发。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000242+00:00"
+}

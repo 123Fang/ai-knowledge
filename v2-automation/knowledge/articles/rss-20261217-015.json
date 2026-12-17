@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-015",
+  "title": "When Do Attribution Graphs Recover Model Interactions? A Held-Out Audit for Feature Modules",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25463",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864355+00:00",
+  "collected_at": "2026-12-17T10:49:04.864355+00:00",
+  "summary": "该论文针对归因图（attribution graph）能否真实恢复模型内部特征模块之间的交互这一问题，提出了一种留出审计（held-out audit）方法，用于检验归因图在未见数据上的泛化性与忠实性。研究通过系统评估归因图对特征模块交互的恢复能力，揭示了其适用条件与失效模式，为可解释性分析工具的可靠性提供了量化依据。该工作对机制可解释性研究中的归因方法验证具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000264+00:00"
+}

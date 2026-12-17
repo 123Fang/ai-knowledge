@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-006",
+  "title": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25247",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864333+00:00",
+  "collected_at": "2026-12-17T10:49:04.864333+00:00",
+  "summary": "该论文提出了一种模板引导的通用智能体框架，用于闭环 TCAD（半导体工艺与器件仿真）设备优化。通过将模板化任务分解与智能体自主决策相结合，实现仿真-优化闭环的自动化迭代，减少人工干预。该方法展示了 LLM 智能体在工程仿真领域的应用潜力，为半导体器件设计自动化提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000244+00:00"
+}

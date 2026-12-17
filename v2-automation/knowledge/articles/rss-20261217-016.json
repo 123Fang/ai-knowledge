@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-016",
+  "title": "Can LLMs Plan Without PDDL Post-Training?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25471",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864358+00:00",
+  "collected_at": "2026-12-17T10:49:04.864358+00:00",
+  "summary": "该论文探讨大语言模型（LLM）在不经过PDDL（规划领域定义语言）后训练的情况下是否具备规划能力，评估其零样本或少样本规划表现，并分析PDDL形式化对规划任务的影响。研究价值在于厘清LLM规划能力的来源与边界，为无需专门微调的规划应用提供参考。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000266+00:00"
+}

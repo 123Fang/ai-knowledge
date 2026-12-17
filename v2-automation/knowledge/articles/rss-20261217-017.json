@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-017",
+  "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25603",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864360+00:00",
+  "collected_at": "2026-12-17T10:49:04.864360+00:00",
+  "summary": "该论文提出 Model Specializer，一个基于智能体（Agentic）的系统，旨在降低大语言模型微调的门槛，使非专家用户也能轻松完成模型定制。系统通过自动化流程处理数据准备、超参数选择和训练配置等复杂环节，从而推动 LLM 微调的民主化。其核心价值在于将智能体技术应用于微调工作流，减少人工干预，提升微调的可及性和效率。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000268+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261217-003",
+  "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25177",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864321+00:00",
+  "collected_at": "2026-12-17T10:49:04.864321+00:00",
+  "summary": "该论文探讨了大型语言模型（LLM）在教育任务上的表现是否依赖于其数学能力，通过实验分析数学能力与教育任务表现之间的相关性。研究有助于理解LLM能力迁移的机制，并为教育场景下的模型评估与选择提供参考。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000237+00:00"
+}

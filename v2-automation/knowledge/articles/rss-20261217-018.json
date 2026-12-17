@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261217-018",
+  "title": "Aligning scientific language-model agents at methodological decision points",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25625",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864363+00:00",
+  "collected_at": "2026-12-17T10:49:04.864363+00:00",
+  "summary": "该论文探讨了科学语言模型智能体在方法论决策点上的对齐问题，提出通过在这些关键决策点进行对齐来提升智能体的科学推理与决策质量。核心价值在于识别并干预科学工作流中的关键节点，为构建更可靠、可解释的科学AI智能体提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000270+00:00"
+}

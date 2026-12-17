@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261217-014",
+  "title": "Learning Latent Specifications from Structural Peers",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.25449",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-17T10:49:04.864353+00:00",
+  "collected_at": "2026-12-17T10:49:04.864353+00:00",
+  "summary": "该论文提出从结构相似的对等实体中学习潜在规格（latent specifications）的方法，旨在通过利用结构对等体之间的共享模式来推断和泛化隐含的规格信息。其核心价值在于为规格学习提供了一种基于结构相似性的新视角，可能适用于代码生成、程序合成或需求推断等场景。由于摘要信息有限，具体技术细节和实验效果尚不明确。",
+  "score": 5,
+  "tags": [
+    "reasoning",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-17T10:49:46.000262+00:00"
+}
