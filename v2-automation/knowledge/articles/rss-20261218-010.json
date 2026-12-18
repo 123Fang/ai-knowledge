@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-010",
+  "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27408",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610442+00:00",
+  "collected_at": "2026-12-18T10:23:02.610442+00:00",
+  "summary": "该论文针对临床诊断智能体提出“经验不等于证据”的核心观点，主张将智能体的记忆机制从简单累积经验转向由证据治理（evidence-governed）的范式。它分析了现有记忆系统在医疗场景中可能因依赖未经验证的经验而导致错误推理的风险，并探讨了如何构建可追溯、可验证的证据驱动记忆架构。这项工作为医疗AI智能体的可靠性与安全性提供了重要的设计原则和评估视角，对高风险领域的智能体部署具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064265+00:00"
+}

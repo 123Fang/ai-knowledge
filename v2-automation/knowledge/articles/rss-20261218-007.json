@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-007",
+  "title": "Reliable Activation Steering under Sampling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27282",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610430+00:00",
+  "collected_at": "2026-12-18T10:23:02.610430+00:00",
+  "summary": "该论文研究在采样（sampling）条件下激活引导（activation steering）的可靠性问题，即当 LLM 采用随机采样而非贪心解码时，激活引导方法是否仍能稳定控制模型行为。内容聚焦于引导效果的方差、稳定性与可复现性，并提出提升采样场景下引导可靠性的方法。其价值在于揭示激活引导在真实部署（默认采样解码）中的潜在失效模式，为可控生成与模型对齐提供更稳健的技术路径。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064259+00:00"
+}

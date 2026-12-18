@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-003",
+  "title": "Allstate has been attacked almost continuously by AI tools",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.allstate.com/serviceupdate",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-18T10:23:02.326086+00:00",
+  "collected_at": "2026-12-18T10:23:02.326086+00:00",
+  "summary": "该内容报道了保险公司 Allstate 持续遭受 AI 工具攻击的事件，揭示了攻击者利用自动化 AI 工具进行大规模、高频次攻击的新趋势。这反映了 AI 技术在安全领域的双刃剑效应，对防御方提出了实时检测和响应 AI 驱动攻击的挑战。该案例为 AI 安全部署和对抗性防御提供了重要的现实参考。",
+  "score": 7,
+  "tags": [
+    "security",
+    "deployment",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064249+00:00"
+}

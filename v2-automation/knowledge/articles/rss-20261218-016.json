@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-016",
+  "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610460+00:00",
+  "collected_at": "2026-12-18T10:23:02.610460+00:00",
+  "summary": "该论文研究了低秩压缩对基于LLM的智能体（agent）性能的影响，揭示了压缩带来的隐性成本。通过系统评估不同压缩率下智能体在规划、工具使用等任务上的表现，量化了压缩与智能体能力之间的权衡关系。这项工作为在资源受限场景下部署高效智能体提供了重要的实证依据和优化方向。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064278+00:00"
+}

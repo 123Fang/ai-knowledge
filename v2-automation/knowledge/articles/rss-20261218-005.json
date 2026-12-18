@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-005",
+  "title": "Are radiologists out of a job? I tested 8 AI models to find out",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-18T10:23:02.326094+00:00",
+  "collected_at": "2026-12-18T10:23:02.326094+00:00",
+  "summary": "作者通过实测8个AI模型在放射影像诊断任务上的表现，评估AI是否可能取代放射科医生。文章提供了多模型对比的实证数据，揭示了当前AI在医学影像领域的实际能力与局限，对理解AI在专业医疗场景的落地具有参考价值。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064253+00:00"
+}

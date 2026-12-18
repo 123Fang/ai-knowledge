@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-002",
+  "title": "AI undermines decades of research on effective problem solving",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-18T10:23:02.326081+00:00",
+  "collected_at": "2026-12-18T10:23:02.326081+00:00",
+  "summary": "该文章讨论了AI（尤其是大型语言模型）如何可能削弱数十年来关于有效问题解决的研究成果。它指出，AI工具可能让用户过度依赖自动化答案，从而减少深度思考和系统性解题策略的运用，对教育、培训和专业实践中的问题解决能力培养构成潜在风险。文章强调了在AI辅助环境中保持批判性思维和元认知技能的重要性，并呼吁重新审视问题解决教学与评估方式。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064246+00:00"
+}

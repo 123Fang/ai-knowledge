@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-015",
+  "title": "From Claims to Context: Holistic Information Verification Requires Contextual Signals",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27575",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610456+00:00",
+  "collected_at": "2026-12-18T10:23:02.610456+00:00",
+  "summary": "该论文指出，仅依赖声明本身进行信息验证存在局限，提出需要结合上下文信号（如来源、时间、语境等）进行整体性验证。其核心价值在于为信息验证任务提供了更全面的框架，强调上下文在判断真实性中的关键作用，对构建更可靠的验证系统具有指导意义。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064276+00:00"
+}

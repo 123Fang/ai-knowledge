@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261218-020",
+  "title": "Inference Scaling",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27736",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610472+00:00",
+  "collected_at": "2026-12-18T10:23:02.610472+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为“Inference Scaling”，聚焦于推理阶段扩展（inference-time scaling）这一 LLM 技术方向。其核心价值在于探讨如何通过增加推理时的计算量（如更长思维链、多次采样、搜索或验证）来提升模型在复杂任务上的表现，而非仅依赖训练规模扩展。该主题对理解当前推理模型与测试时计算（test-time compute）范式具有参考意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064285+00:00"
+}

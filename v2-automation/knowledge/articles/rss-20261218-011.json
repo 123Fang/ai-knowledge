@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261218-011",
+  "title": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27429",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610445+00:00",
+  "collected_at": "2026-12-18T10:23:02.610445+00:00",
+  "summary": "该论文提出了一种用于目标选择的自适应人类监督框架，将人类介入决策建模为动态状态变量，以在自动化效率与监督有效性之间实现平衡。其核心价值在于为高风险AI系统（如自主武器或关键决策支持）中的人类监督提供可量化的动态控制方法，有助于提升系统的安全性与可问责性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064267+00:00"
+}

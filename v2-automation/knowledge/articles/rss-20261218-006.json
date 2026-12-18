@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261218-006",
+  "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.27260",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-18T10:23:02.610394+00:00",
+  "collected_at": "2026-12-18T10:23:02.610394+00:00",
+  "summary": "该论文提出了一种基于概率锚定的方法，用于药物警戒中疑似重复报告的二级裁定，通过算法开发与验证提升重复检测的准确性。该方法利用概率模型对候选重复报告进行评分和校准，为药物警戒数据清洗提供可解释的决策支持。研究通过验证展示了该方法在减少误判和漏判方面的价值，适用于真实世界药物安全监测场景。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-18T10:23:38.064256+00:00"
+}
