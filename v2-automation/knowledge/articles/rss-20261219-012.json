@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-012",
+  "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/phonon-small",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T09:53:42.718579+00:00",
+  "collected_at": "2026-12-19T09:53:42.718579+00:00",
+  "summary": "Hugging Face 开源了三个 Phonon 文本转语音（TTS）模型，模型体积从 12 MB 到 22 MB，主打超小体积与端侧部署能力。该工作展示了如何在极低参数量下保持可用的语音合成质量，降低了 TTS 在资源受限设备上的落地门槛。对关注轻量级音频模型、边缘部署和开源语音技术的开发者具有较高参考价值。",
+  "score": 7,
+  "tags": [
+    "audio",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T09:54:14.409182+00:00"
+}

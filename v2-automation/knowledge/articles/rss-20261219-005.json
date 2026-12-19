@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-005",
+  "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T09:53:42.718556+00:00",
+  "collected_at": "2026-12-19T09:53:42.718556+00:00",
+  "summary": "该文章来自 Hugging Face 博客，系统性地梳理了 AI 评估生态系统的全貌，重点探讨了评估过程中的专业知识、访问权限和开放性问题。文章分析了当前评估工具、基准测试和社区实践如何影响 AI 模型的可信度与公平性，并指出了开放评估对于推动技术透明和负责任发展的重要性。对于关注 AI 评估方法论和生态建设的从业者具有较高的参考价值。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T09:54:14.409166+00:00"
+}

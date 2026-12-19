@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261219-004",
+  "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T09:53:42.718549+00:00",
+  "collected_at": "2026-12-19T09:53:42.718549+00:00",
+  "summary": "Granite Switch 4.1.2 是 Hugging Face 发布的一项技术，旨在通过 Granite Switch 增强前沿大语言模型的能力。该方案可能涉及模型路由或切换机制，使前沿模型能够动态调用专用模型或工具，从而提升特定任务的表现。其价值在于提供了一种低成本、可扩展的方式来扩展前沿模型的功能边界，而无需重新训练整个大模型。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "tool-use",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T09:54:14.409163+00:00"
+}

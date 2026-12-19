@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261219-006",
+  "title": "SmolSwarm: learning to collaborate through self-distillation",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/smolswarm",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T09:53:42.718560+00:00",
+  "collected_at": "2026-12-19T09:53:42.718560+00:00",
+  "summary": "SmolSwarm 提出了一种通过自蒸馏（self-distillation）让多个小型模型学习协作的方法，旨在提升多智能体系统的整体能力。该技术利用模型间的相互学习与知识传递，无需额外的大规模标注数据，为资源受限场景下的多智能体协作提供了高效方案。其价值在于探索了自蒸馏在多智能体协作中的新应用，有望降低多智能体系统的训练与部署成本。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T09:54:14.409168+00:00"
+}

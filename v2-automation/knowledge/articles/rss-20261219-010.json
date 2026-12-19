@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261219-010",
+  "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+  "source": "rss:Hugging Face Blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+  "author": "Hugging Face Blog",
+  "published_at": "2026-12-19T09:53:42.718573+00:00",
+  "collected_at": "2026-12-19T09:53:42.718573+00:00",
+  "summary": "该文章探讨了如何构建稳健且具备领域适应能力的表格基础模型，针对表格数据在特征异构、分布偏移和领域差异上的挑战，提出了提升模型鲁棒性与迁移能力的方法。内容涵盖预训练策略、领域自适应技术及评估实践，对表格机器学习的研究与落地具有参考价值。",
+  "score": 7,
+  "tags": [
+    "fine-tuning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-19T09:54:14.409176+00:00"
+}
