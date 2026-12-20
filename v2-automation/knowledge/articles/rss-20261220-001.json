@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261220-001",
+  "title": "Expanding our safeguards on AI research",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-20T09:57:17.424428+00:00",
+  "collected_at": "2026-12-20T09:57:17.424428+00:00",
+  "summary": "该内容讨论 AI 研究安全防护措施的扩展，涉及对高风险研究（如模型能力评估、滥用风险）的管控策略。核心价值在于为 AI 研发团队提供安全治理框架和最佳实践参考，帮助平衡创新与风险。",
+  "score": 6,
+  "tags": [
+    "security",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-20T09:57:53.253618+00:00"
+}
