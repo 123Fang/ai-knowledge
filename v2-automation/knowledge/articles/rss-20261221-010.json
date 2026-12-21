@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-010",
+  "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29697",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T11:34:43.193136+00:00",
+  "collected_at": "2026-12-21T11:34:43.193136+00:00",
+  "summary": "该论文提出了一种多模态 fMRI 基础模型，旨在将被动观测的脑活动信号转化为自然对话交互。核心在于利用基础模型架构融合 fMRI 数据与语言模态，实现从被动观测到主动对话的范式转变。其价值在于为脑机接口和认知神经科学提供了新的技术路径，有望推动基于脑信号的交互系统发展。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109330+00:00"
+}

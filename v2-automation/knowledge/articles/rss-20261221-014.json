@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-014",
+  "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29759",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T11:34:43.193148+00:00",
+  "collected_at": "2026-12-21T11:34:43.193148+00:00",
+  "summary": "该论文提出了一种名为“概率引导推理”（Probability-Guided Reasoning）的新型弹性测试时推理范式，旨在通过概率信号动态调节推理过程中的计算投入。其核心价值在于让模型根据置信度自适应地分配推理资源，在准确率与推理成本之间取得更优平衡，为测试时扩展（test-time scaling）提供了更灵活高效的思路。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109339+00:00"
+}

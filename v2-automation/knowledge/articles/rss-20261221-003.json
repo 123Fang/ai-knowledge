@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-003",
+  "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-21T11:34:42.806757+00:00",
+  "collected_at": "2026-12-21T11:34:42.806757+00:00",
+  "summary": "文章探讨了 Anthropic 提出的 AI 安全护栏终局方案：通过法律强制实施 AI 护栏，并利用密码学技术（如零知识证明、签名验证）来确保模型行为符合规范且可审计。该内容将 AI 安全从纯技术层面扩展到法律与密码学交叉领域，为监管合规和可信 AI 部署提供了新思路，具有较高的前瞻性和讨论价值。",
+  "score": 7,
+  "tags": [
+    "security",
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109313+00:00"
+}

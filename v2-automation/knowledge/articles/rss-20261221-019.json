@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261221-019",
+  "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29806",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T11:34:43.193165+00:00",
+  "collected_at": "2026-12-21T11:34:43.193165+00:00",
+  "summary": "DuoGate 提出了一种面向语言智能体的动作与上下文双重控制机制，旨在提升智能体在真实任务中的可靠性。该方法通过对智能体可执行动作和所处上下文进行约束与门控，减少越权操作和错误决策。其价值在于为构建更安全、可控的 LLM 智能体系统提供了可落地的控制框架。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "tool-use",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109349+00:00"
+}

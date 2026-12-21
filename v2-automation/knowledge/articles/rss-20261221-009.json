@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261221-009",
+  "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29693",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T11:34:43.193133+00:00",
+  "collected_at": "2026-12-21T11:34:43.193133+00:00",
+  "summary": "该论文指出生成式推荐不应简单套用语言建模的离散词元范式，提出将物品序列与离散词元解耦，以更贴合推荐任务本质。核心价值在于重新审视生成式检索中物品表示与序列建模的耦合问题，为推荐系统设计更合理的生成式架构提供理论依据与改进方向。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109328+00:00"
+}

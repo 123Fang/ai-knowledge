@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261221-007",
+  "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.29654",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-21T11:34:43.193125+00:00",
+  "collected_at": "2026-12-21T11:34:43.193125+00:00",
+  "summary": "该论文研究了三个代数计算主题：无除法结式计算、全密度模子集和问题，以及椭圆曲线上的代数合冲。核心贡献在于提出避免除法的算法技术，可能提升计算稳定性和效率，并探索了模子集和问题在所有密度下的新解法。这些结果对代数算法、密码学及计算复杂性理论具有理论价值，但应用场景较为专门。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-21T11:35:15.109322+00:00"
+}
