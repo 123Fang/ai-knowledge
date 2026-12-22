@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-013",
+  "title": "Diana: Calibrating the Per-Token Null for Membership Inference on Fine-Tuned LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31696",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453949+00:00",
+  "collected_at": "2026-12-22T11:04:45.453949+00:00",
+  "summary": "该论文提出 Diana 方法，用于在微调后的 LLM 上进行成员推断攻击（Membership Inference），核心是校准每个 token 的零假设（per-token null）分布，以更准确地判断某条数据是否被用于微调。该方法针对微调场景下成员推断信号弱、易受 token 级噪声干扰的问题，通过逐 token 校准提升检测精度。其价值在于为 LLM 微调数据的隐私泄露风险评估提供了更可靠的审计工具，对模型部署中的隐私安全具有实际意义。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning",
+    "security",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423657+00:00"
+}

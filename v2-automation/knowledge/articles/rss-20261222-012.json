@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-012",
+  "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31674",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453947+00:00",
+  "collected_at": "2026-12-22T11:04:45.453947+00:00",
+  "summary": "该论文提出通过点轨迹预测来学习动作条件世界模型，使智能体能够根据自身动作预测场景中点云或关键点的未来运动轨迹。该方法将世界建模转化为轨迹预测任务，有助于提升基于视觉的规划与决策能力。其价值在于为机器人操作和具身智能提供了一种可解释、动作敏感的环境动态建模思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423655+00:00"
+}

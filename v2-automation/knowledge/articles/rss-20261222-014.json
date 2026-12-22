@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-014",
+  "title": "Interactions between tree search and task simplification in planning",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31704",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453952+00:00",
+  "collected_at": "2026-12-22T11:04:45.453952+00:00",
+  "summary": "该论文探讨了自动规划中树搜索与任务简化之间的相互作用，分析了任务简化如何影响搜索效率以及搜索过程如何指导简化策略。研究可能提出了结合两者的规划框架，以提升复杂规划问题的求解性能。其价值在于为规划算法设计提供了新的理论视角和实用方法。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423659+00:00"
+}

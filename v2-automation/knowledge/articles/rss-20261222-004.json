@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-004",
+  "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31466",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453914+00:00",
+  "collected_at": "2026-12-22T11:04:45.453914+00:00",
+  "summary": "该论文针对 AI 系统可能造成的危害，构建了一套危害分类体系（taxonomy），并配套发布了数据集与真实世界危害地图。其核心价值在于为 AI 安全与风险评估提供结构化的分类框架和实证数据支撑，有助于研究者与从业者系统性地识别、归类和分析 AI 危害事件。",
+  "score": 7,
+  "tags": [
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423638+00:00"
+}

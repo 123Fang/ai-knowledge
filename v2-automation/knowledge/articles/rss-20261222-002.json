@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-002",
+  "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31382",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453906+00:00",
+  "collected_at": "2026-12-22T11:04:45.453906+00:00",
+  "summary": "该论文探讨了在AI辅助同行评审中引入少量人类判断的必要性。研究发现，AI辅助评审虽能提升评审质量，但会增加领域主席（Area Chairs）的工作负担，因为需要额外监督和协调。文章强调，适度的人类判断对于平衡效率与评审可靠性至关重要，为AI辅助评审系统的设计提供了实践指导。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423633+00:00"
+}

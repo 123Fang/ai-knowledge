@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261222-010",
+  "title": "Hierarchical Embedding of DNA Barcode Taxonomy with Hyperbolic Entailment Cones",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31618",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453940+00:00",
+  "collected_at": "2026-12-22T11:04:45.453940+00:00",
+  "summary": "该论文提出了一种基于双曲空间蕴涵锥的层次化嵌入方法，用于对DNA条形码分类体系进行建模。通过将分类层级结构映射到双曲几何中，利用蕴涵锥表示父子关系，从而更有效地捕捉生物分类中的层次语义。该方法有望提升DNA条形码物种鉴定的准确性和可解释性，为生物信息学中的层次分类问题提供新的技术思路。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423651+00:00"
+}

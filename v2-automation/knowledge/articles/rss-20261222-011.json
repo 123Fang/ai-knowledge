@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261222-011",
+  "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31632",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453944+00:00",
+  "collected_at": "2026-12-22T11:04:45.453944+00:00",
+  "summary": "该论文提出了一个随机框架，用于在企业AI智能体部署中权衡自建、购买或共享策略，综合考虑成本、价值、复用性和推广时机。其核心价值在于为决策者提供量化分析工具，以应对不确定性和多目标优化问题，辅助制定更合理的AI智能体投资与部署路线图。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "deployment",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423653+00:00"
+}

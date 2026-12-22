@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261222-008",
+  "title": "Pirates of America: A Simulated Environment for Evaluating Agentic Systems in Conflict Scenarios",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.31562",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-22T11:04:45.453935+00:00",
+  "collected_at": "2026-12-22T11:04:45.453935+00:00",
+  "summary": "该论文提出了一个名为“Pirates of America”的模拟环境，用于评估智能体系统在冲突场景下的表现。其核心价值在于为多智能体交互、策略推理和对抗性决策提供了一个可复现的测试平台，有助于推动智能体在复杂动态环境中的能力评估与安全性研究。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-22T11:05:21.423647+00:00"
+}
