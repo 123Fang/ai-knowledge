@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-002",
+  "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37838",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465852+00:00",
+  "collected_at": "2026-12-24T11:12:51.465852+00:00",
+  "summary": "该论文提出 Production Engineering Benchmark（PEB），用于在真实生产系统上评估 AI Agent 的工程能力，而非仅依赖合成任务或静态基准。其核心价值在于将评测场景从实验室扩展到线上生产环境，覆盖部署、运维、故障排查等实际工程环节，为 Agent 的可靠性与实用性提供更贴近现实的衡量标准。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548738+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-017",
+  "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.38051",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465914+00:00",
+  "collected_at": "2026-12-24T11:12:51.465914+00:00",
+  "summary": "该论文对多智能体系统在理论物理和数学领域的表现进行了基准测试，探讨多个AI智能体协作是否比单个智能体更聪明。研究通过设计相关任务，评估了多智能体架构在复杂推理问题上的效果，为多智能体系统的能力边界和适用场景提供了实证参考。其价值在于为AI在科学发现中的应用提供了评估框架和初步结论。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548779+00:00"
+}

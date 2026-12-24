@@ -1,0 +1,19 @@
+{
+  "id": "github-20261224-012",
+  "title": "catex-lab/opc-agent",
+  "source": "github",
+  "source_url": "https://github.com/catex-lab/opc-agent",
+  "author": "catex-lab",
+  "published_at": "2026-12-23T12:30:14Z",
+  "collected_at": "2026-12-24T11:12:50.901778+00:00",
+  "summary": "该项目是一个基于 Electron 和 TypeScript 的桌面应用，将本机安装的多个 AI Agent CLI（如 Claude Code、Codex 等十余种）整合到一个 IM 风格的界面中，支持单聊、群聊和按人分派任务。它解决了多 Agent 工具分散、切换繁琐的问题，提供了统一的任务调度和协作入口，降低了多 Agent 工作流的使用门槛。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "multi-agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548719+00:00"
+}

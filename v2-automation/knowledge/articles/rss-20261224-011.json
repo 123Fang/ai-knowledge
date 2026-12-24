@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-011",
+  "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37982",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465893+00:00",
+  "collected_at": "2026-12-24T11:12:51.465893+00:00",
+  "summary": "该论文提出一种将智能体工作记忆（Agent Working Memory）进行“玻璃盒”化（可解释、可控制）的方法，通过图编辑（Graph Edits）来显式表示和操作记忆结构。核心价值在于让智能体的记忆压缩过程变得透明且可控，从而提升智能体在长程任务中的可解释性与可靠性。该方法结合了图表示与记忆管理，为智能体记忆的调试和优化提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548764+00:00"
+}

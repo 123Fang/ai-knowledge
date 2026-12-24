@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-010",
+  "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37956",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465889+00:00",
+  "collected_at": "2026-12-24T11:12:51.465889+00:00",
+  "summary": "该论文提出一种基于事件溯源（event-sourcing）的知识图谱架构，用于将开放世界本体（open-world ontologies）转化为运行时可执行的保障契约（runtime assurance contracts）。其核心价值在于为智能体或自主系统提供可验证、可追溯的运行时约束机制，使知识图谱从静态语义表示升级为动态合规与安全保障基础设施。该工作融合了本体工程、事件溯源与运行时验证，适合关注知识图谱、智能体安全与系统可靠性的研究者参考。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548761+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-005",
+  "title": "Rethinking Abstraction in AI",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37879",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465870+00:00",
+  "collected_at": "2026-12-24T11:12:51.465870+00:00",
+  "summary": "该论文重新审视了人工智能中的抽象概念，探讨了抽象在AI系统（尤其是基于LLM的智能体）中的角色与实现方式。内容可能涉及抽象对推理、规划、工具使用和泛化能力的影响，并提出了新的理论框架或评估方法。其价值在于为AI研究者提供了对抽象机制的深入理解，有助于设计更鲁棒和可解释的AI系统。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548747+00:00"
+}

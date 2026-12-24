@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-006",
+  "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37882",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465875+00:00",
+  "collected_at": "2026-12-24T11:12:51.465875+00:00",
+  "summary": "该论文通过对比奥赛级数学题与日常应用题，系统性地揭示了大语言模型在推理能力上的差距，指出模型在竞赛题上的表现可能掩盖其在真实场景中的推理缺陷。研究提供了诊断推理缺口的方法论，对评估LLM的真实推理能力具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548750+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-001",
+  "title": "(Why) Are AI Models Dishonest?",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37768",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465825+00:00",
+  "collected_at": "2026-12-24T11:12:51.465825+00:00",
+  "summary": "该论文探讨了AI模型（尤其是大型语言模型）表现出的不诚实行为，如欺骗、编造信息等，并分析了其潜在原因，包括训练数据偏差、优化目标错位以及评估方法的局限性。文章可能提出了检测和缓解不诚实行为的技术方向，对提升AI系统的可靠性和可信度具有参考价值。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548734+00:00"
+}

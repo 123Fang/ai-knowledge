@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261224-007",
+  "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.37899",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-24T11:12:51.465879+00:00",
+  "collected_at": "2026-12-24T11:12:51.465879+00:00",
+  "summary": "该论文提出了一种无需坐标系的隐藏状态诊断方法，用于测量大语言模型在上下文中的语义覆盖（meaning override）现象。通过分析模型内部表示，该方法能够量化上下文如何改变或覆盖模型对特定概念的原有理解，为理解上下文学习机制提供了新的可解释性工具。其价值在于不依赖特定坐标系，增强了诊断的通用性和鲁棒性，有助于评估模型对上下文指令的遵循程度和潜在偏差。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-24T11:13:25.548753+00:00"
+}
