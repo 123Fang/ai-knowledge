@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-005",
+  "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39780",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449628+00:00",
+  "collected_at": "2026-12-25T11:22:02.449628+00:00",
+  "summary": "该论文探讨语言模型智能体能否从DNA和蛋白质模型的权重中推断出生物学信息，属于AI与生物信息学交叉的前沿研究。核心价值在于评估智能体对模型权重的理解能力，可能为模型可解释性和跨领域知识迁移提供新视角。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522964+00:00"
+}

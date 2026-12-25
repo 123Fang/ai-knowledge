@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-004",
+  "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://github.com/erfanzar/inferrex",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-25T11:22:02.260953+00:00",
+  "collected_at": "2026-12-25T11:22:02.260953+00:00",
+  "summary": "Inferrax 是一个用 Rust 编写、基于 Metal 4.1 的 LLM 推理引擎，能够在 23 GiB 内存中运行 95B 参数的 MoE 模型。该项目展示了在 Apple 硬件上通过 Metal 4.1 和 MoE 稀疏激活实现大模型高效推理的工程实践，对本地部署超大模型具有参考价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522961+00:00"
+}

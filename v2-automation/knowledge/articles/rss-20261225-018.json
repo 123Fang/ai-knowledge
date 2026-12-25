@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-018",
+  "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40074",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449715+00:00",
+  "collected_at": "2026-12-25T11:22:02.449715+00:00",
+  "summary": "该论文探讨了语言模型中的潜台词痕迹（subliminal traces）如何携带特征含义，例如通过分析模型对特定特征（如“爱大象”）的隐式表达（如写更大的数字）来揭示其内部表征。研究展示了这些微妙信号能够反映模型对概念的理解，为评估模型内部知识提供了一种新方法。其价值在于增强了对语言模型可解释性和潜在偏见的理解，并可能应用于模型审计与安全评估。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.523003+00:00"
+}

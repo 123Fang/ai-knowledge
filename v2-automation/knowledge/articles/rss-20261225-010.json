@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-010",
+  "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39837",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449680+00:00",
+  "collected_at": "2026-12-25T11:22:02.449680+00:00",
+  "summary": "MateriAl 是一个面向短纤维增强复合材料的虚拟表征工程师系统，旨在通过 AI 技术自动化材料表征流程。该系统可能结合了智能体（agent）与工具使用（tool-use）能力，模拟工程师进行材料性能预测与分析。其核心价值在于减少对物理实验的依赖，加速复合材料的设计与优化迭代。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522979+00:00"
+}

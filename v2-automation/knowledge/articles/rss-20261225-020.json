@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-020",
+  "title": "Guiding the Blind: Planning with Non-deterministic Actions without State Observability",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.40123",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449726+00:00",
+  "collected_at": "2026-12-25T11:22:02.449726+00:00",
+  "summary": "该论文研究在状态不可观测且动作具有非确定性条件下的规划问题，提出了一种引导式规划方法（Guiding the Blind），旨在解决部分可观测马尔可夫决策过程（POMDP）中动作结果不确定且无法直接观测状态的挑战。其核心价值在于为机器人、自主系统等实际场景中的不确定性规划提供了一种新的求解思路，有助于提升在信息不完全环境下的决策可靠性。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.523009+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-016",
+  "title": "Inference-Time Attention Manipulation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39943",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449706+00:00",
+  "collected_at": "2026-12-25T11:22:02.449706+00:00",
+  "summary": "该论文提出了一种在推理阶段直接操纵注意力机制的方法，无需重新训练模型即可动态调整注意力权重，从而引导模型输出更符合特定需求的结果。其核心价值在于为LLM推理控制提供了轻量级、可解释的干预手段，可应用于提示工程增强、安全对齐和推理时行为修正等场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "prompt-engineering",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522997+00:00"
+}

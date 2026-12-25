@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261225-006",
+  "title": "Safe Automated Research",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39815",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449656+00:00",
+  "collected_at": "2026-12-25T11:22:02.449656+00:00",
+  "summary": "该内容来自 arXiv cs.AI，标题为《Safe Automated Research》，探讨自动化研究（Automated Research）中的安全性问题。其核心价值在于为 AI 驱动的自动化科研流程提供安全框架或风险分析，可能涉及智能体自主实验、工具调用与结果验证等环节。由于缺乏详细摘要，具体方法尚不明确，但主题对关注 AI 安全与自动化科研的读者具有参考意义。",
+  "score": 6,
+  "tags": [
+    "agent",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522967+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-001",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-25T11:22:02.260879+00:00",
+  "collected_at": "2026-12-25T11:22:02.260879+00:00",
+  "summary": "英伟达 CEO 黄仁勋宣布公司将成为前沿 AI 模型公司，标志着其从硬件供应商向模型研发者的战略转型。此举可能加剧与 OpenAI、Google 等模型厂商的竞争，并推动 GPU 与模型协同优化。该动态对 AI 产业格局和部署策略有重要影响。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522939+00:00"
+}

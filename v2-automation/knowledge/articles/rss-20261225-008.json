@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261225-008",
+  "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.39826",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-25T11:22:02.449670+00:00",
+  "collected_at": "2026-12-25T11:22:02.449670+00:00",
+  "summary": "该论文研究滚动卫星调度中移动船舶的增量观测机会生成问题，提出一种增量式方法动态生成观测机会，以应对船舶位置变化和卫星过境窗口的实时性要求。其核心价值在于提升滚动调度框架下对移动目标的观测机会生成效率与调度响应能力，适用于对地观测卫星任务规划场景。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-25T11:22:36.522973+00:00"
+}
