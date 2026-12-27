@@ -1,0 +1,20 @@
+{
+  "id": "github-20261227-003",
+  "title": "0xK3vin/MegaMemory",
+  "source": "github",
+  "source_url": "https://github.com/0xK3vin/MegaMemory",
+  "author": "0xK3vin",
+  "published_at": "2026-12-27T06:30:39Z",
+  "collected_at": "2026-12-27T10:58:34.604985+00:00",
+  "summary": "MegaMemory 是一个为编码代理设计的持久化项目知识图谱工具，通过 MCP 服务器提供语义搜索、进程内嵌入和 Web 浏览器功能。它旨在帮助 AI 编码代理长期记忆项目上下文，提升代码生成和问题解决的连贯性与准确性。该项目结合了知识图谱与向量检索技术，为代理提供结构化且可语义查询的项目知识。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "mcp",
+    "rag",
+    "code-generation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-27T10:59:11.720411+00:00"
+}
