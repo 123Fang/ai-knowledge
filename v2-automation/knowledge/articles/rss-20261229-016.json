@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-016",
+  "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41743",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204497+00:00",
+  "collected_at": "2026-12-29T12:04:01.204497+00:00",
+  "summary": "该论文针对LLM工具调用中的参数失败问题，提出了一种诊断方法，区分了参数格式正确但值错误的情况。通过分析失败模式，帮助开发者定位工具使用中的具体错误来源，提升LLM代理的可靠性和调试效率。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "tool-use",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031793+00:00"
+}

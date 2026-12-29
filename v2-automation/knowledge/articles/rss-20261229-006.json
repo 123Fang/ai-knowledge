@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-006",
+  "title": "A Tractable Circuit Zoo",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41599",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204453+00:00",
+  "collected_at": "2026-12-29T12:04:01.204453+00:00",
+  "summary": "该论文提出了一个名为“Tractable Circuit Zoo”的电路集合，旨在系统性地研究可处理（tractable）的电路模型。它可能提供了多种电路结构的统一框架或基准，用于分析其表达能力、学习效率或推理复杂度。这项工作有助于理解神经网络电路的可解释性与计算可行性之间的权衡，为相关研究提供标准化测试平台。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031764+00:00"
+}

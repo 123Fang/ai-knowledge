@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-002",
+  "title": "Penelope Chess: Two Paths to Victory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41516",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204424+00:00",
+  "collected_at": "2026-12-29T12:04:01.204424+00:00",
+  "summary": "该内容为 arXiv cs.AI 上题为《Penelope Chess: Two Paths to Victory》的论文，从标题看探讨国际象棋 AI 的两种取胜路径，可能涉及搜索与学习或不同策略范式的对比。由于仅提供标题与来源、缺少摘要正文，具体方法与实验结论无法确认，技术价值有待进一步阅读原文评估。",
+  "score": 5,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031752+00:00"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261229-019",
+  "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41797",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204508+00:00",
+  "collected_at": "2026-12-29T12:04:01.204508+00:00",
+  "summary": "该论文提出 SOLAR-MA，一种面向 ReAct 式智能体的自动化框架，核心在于规划阶段的确定性（Planning-Time Determinism）与有界修复（Bounded Repair）机制。它旨在解决 LLM 智能体在工具调用与多步推理中因随机性导致的不可复现与错误累积问题，通过约束规划过程并提供有限次数的修复回路来提升可靠性。该工作对智能体系统的工程化部署与可验证性具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "tool-use",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031801+00:00"
+}

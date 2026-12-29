@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-010",
+  "title": "Large-Scale Combinatorial Optimizations Using Reinforcement Learning: GPU-based Massively Parallel Environments and Benchmark",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41642",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204470+00:00",
+  "collected_at": "2026-12-29T12:04:01.204470+00:00",
+  "summary": "该论文研究如何利用强化学习求解大规模组合优化问题，重点提出基于 GPU 的大规模并行环境构建方法，以加速 RL 训练中的环境交互与采样。同时，作者提供了相应的基准测试，用于评估不同并行环境方案在求解组合优化任务上的效率与效果。其价值在于将 GPU 并行仿真与 RL 结合，为大规模组合优化提供可扩展的训练与评测框架。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031775+00:00"
+}

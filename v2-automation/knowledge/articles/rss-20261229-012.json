@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-012",
+  "title": "Advancing cross-sector early warning and climate resilience in Brazil with self-improving S2SHazardAgent",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41673",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204479+00:00",
+  "collected_at": "2026-12-29T12:04:01.204479+00:00",
+  "summary": "该论文提出 S2SHazardAgent，一种面向巴西跨行业早期预警与气候韧性建设的自改进智能体系统。其核心思路是将灾害预警流程建模为可自我迭代的 agent 工作流，通过持续反馈优化预警决策与跨部门协同。该工作展示了 agent 技术在气候风险治理与公共安全场景中的落地价值，为多源异构数据下的实时预警提供了可复用的工程范式。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "reasoning",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031783+00:00"
+}

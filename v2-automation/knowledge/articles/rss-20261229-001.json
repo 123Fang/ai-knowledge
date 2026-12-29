@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261229-001",
+  "title": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41482",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204380+00:00",
+  "collected_at": "2026-12-29T12:04:01.204380+00:00",
+  "summary": "该论文提出 ReBound，一种针对 Mamba 模型预填充阶段（prefill）的读出感知边界剪枝方法，旨在提升推理效率。通过识别并剪除对最终读出贡献较小的边界状态，ReBound 在保持模型精度的同时减少计算量。该工作为 Mamba 类状态空间模型的高效部署提供了新的优化思路，具有较好的工程应用价值。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031747+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261229-020",
+  "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.41831",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-29T12:04:01.204512+00:00",
+  "collected_at": "2026-12-29T12:04:01.204512+00:00",
+  "summary": "该论文提出 Kanon，一种面向 LLM 加速器内核的基础设施级递归自我改进框架。它通过将内核优化过程本身作为可迭代、可自动改进的基础设施，使 LLM 能够递归地生成、评估并优化高性能计算内核。核心价值在于将自我改进从模型层面下沉到系统基础设施层面，为 LLM 加速器内核的自动化优化提供了新范式。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "code-generation",
+    "agent"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-29T12:10:00.031803+00:00"
+}
