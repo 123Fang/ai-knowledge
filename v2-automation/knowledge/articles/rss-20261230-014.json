@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-014",
+  "title": "RelShield: Maximally Permissive Shields for Tool-Using Agents over Relational Data",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45692",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092495+00:00",
+  "collected_at": "2026-12-30T11:36:49.092495+00:00",
+  "summary": "该论文提出 RelShield，一种针对基于关系数据使用工具的 AI 代理的安全防护机制，旨在提供最大允许性的防护。其核心是在保证代理操作安全性的同时，尽可能不限制合法工具调用，从而平衡安全与功能。该工作对于提升工具使用型代理在关系数据库等结构化环境中的可靠部署具有参考价值。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "tool-use",
+    "security",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652133+00:00"
+}

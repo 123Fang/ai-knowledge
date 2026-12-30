@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-003",
+  "title": "SomebodyGPT – Humans Replace AI",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://somebodygpt.com/",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-30T11:36:48.866685+00:00",
+  "collected_at": "2026-12-30T11:36:48.866685+00:00",
+  "summary": "SomebodyGPT 是一个反向图灵测试式的实验项目，用真人替代 AI 来回答用户提问，以此探讨 AI 与人类在对话中的边界和信任问题。该项目通过模拟 LLM 的交互方式，让人类扮演 AI 助手，既是对当前 AI 能力的一种幽默反思，也为评估人机交互体验提供了新颖视角。其价值在于引发对 AI 拟人化、用户预期以及人机协作模式的讨论。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652101+00:00"
+}

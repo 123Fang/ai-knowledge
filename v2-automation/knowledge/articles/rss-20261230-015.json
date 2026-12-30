@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-015",
+  "title": "Is AI for Humanity or Humanity for AI? A Multidimensional Framework for Assessing Human Benefits, Resource Costs, and Societal Risks",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45710",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092499+00:00",
+  "collected_at": "2026-12-30T11:36:49.092499+00:00",
+  "summary": "该论文提出一个多维评估框架，用于系统衡量 AI 对人类带来的收益、资源消耗（算力、能源、数据等）以及社会风险，探讨“AI 为人类服务还是人类为 AI 服务”这一核心问题。其价值在于为 AI 技术发展与部署提供兼顾效益、成本与风险的综合评价视角，有助于政策制定者和研究者进行更负责任的 AI 决策。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "deployment",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652136+00:00"
+}

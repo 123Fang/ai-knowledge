@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-009",
+  "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45556",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092474+00:00",
+  "collected_at": "2026-12-30T11:36:49.092474+00:00",
+  "summary": "ORPilot 0.2 针对中间表示（IR）建模可靠性问题，引入了解决方案验证与检索增强生成（RAG）机制。该工作通过验证生成的 IR 解决方案的正确性，并结合 RAG 检索相关上下文信息，提升了建模过程的准确性和鲁棒性。其价值在于为基于 LLM 的代码生成与程序分析任务提供了一种可验证、可追溯的改进范式，有助于减少幻觉并提高工程可靠性。",
+  "score": 7,
+  "tags": [
+    "rag",
+    "code-generation",
+    "evaluation",
+    "llm"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652119+00:00"
+}

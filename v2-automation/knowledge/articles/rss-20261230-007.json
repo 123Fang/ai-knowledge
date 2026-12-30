@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-007",
+  "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45519",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092464+00:00",
+  "collected_at": "2026-12-30T11:36:49.092464+00:00",
+  "summary": "该论文提出ScattSBDD，一种用于基于结构的药物设计（SBDD）的多尺度图散射增强扩散模型。它利用图散射变换捕捉分子图的多尺度结构信息，并将其融入扩散生成过程，以提升药物分子生成的多样性和有效性。该方法在保持3D结构约束的同时增强了模型对复杂分子拓扑的表征能力，为SBDD领域提供了新的技术思路。",
+  "score": 7,
+  "tags": [
+    "vision",
+    "reasoning"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652114+00:00"
+}

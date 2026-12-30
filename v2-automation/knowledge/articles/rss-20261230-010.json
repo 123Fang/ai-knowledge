@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-010",
+  "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45560",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092479+00:00",
+  "collected_at": "2026-12-30T11:36:49.092479+00:00",
+  "summary": "该论文提出了一种多智能体系统，用于从提示到影响的因果分析，并引入可信度门控估计机制。系统通过多个智能体协作完成因果推断任务，利用可信度评估来筛选和加权估计结果，从而提高因果分析的可靠性。其价值在于将多智能体架构与因果推断相结合，为复杂场景下的自动化因果分析提供了新思路。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652122+00:00"
+}

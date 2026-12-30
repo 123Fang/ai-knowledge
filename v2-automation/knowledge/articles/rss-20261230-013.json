@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-013",
+  "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45685",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092491+00:00",
+  "collected_at": "2026-12-30T11:36:49.092491+00:00",
+  "summary": "该论文研究在选择性验证标签的学习场景中，自适应后续查询（adaptive follow-up）的价值。核心问题是当标注预算有限、只能对部分样本进行验证时，如何动态决定哪些样本值得进一步获取标签。论文通过理论分析与实验表明，自适应策略相比静态或随机采样能更有效地提升学习性能，为主动学习与弱监督结合的标注成本优化提供了依据。",
+  "score": 6,
+  "tags": [
+    "evaluation",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652130+00:00"
+}

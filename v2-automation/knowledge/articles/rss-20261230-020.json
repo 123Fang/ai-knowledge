@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-020",
+  "title": "The Beginning of Timeline Engineering for Digital Wastewater Treatment Plants",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45853",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092525+00:00",
+  "collected_at": "2026-12-30T11:36:49.092525+00:00",
+  "summary": "该论文提出了面向数字污水处理厂的时间线工程（Timeline Engineering）概念，旨在通过时间序列建模与工程化方法优化污水处理厂的运行管理。内容可能涉及利用AI技术对污水处理过程中的时序数据进行建模、预测与决策支持，以提升处理效率和降低能耗。其价值在于将时间线工程引入环境工程领域，为数字孪生和智能运维提供新思路。",
+  "score": 6,
+  "tags": [
+    "deployment",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652150+00:00"
+}

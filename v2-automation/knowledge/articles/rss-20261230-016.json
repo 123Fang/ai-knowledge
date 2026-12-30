@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261230-016",
+  "title": "Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45723",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092506+00:00",
+  "collected_at": "2026-12-30T11:36:49.092506+00:00",
+  "summary": "该论文针对多智能体系统中的跨智能体攻击问题，指出现有研究过度依赖攻击成功率这一单一指标，提出 MASRange 框架以更全面地理解和评估跨智能体攻击的影响。其核心价值在于超越简单的成功率度量，为多智能体系统的安全评估提供更细粒度的分析视角，有助于发现传统指标掩盖的安全风险。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "security",
+    "evaluation",
+    "agent"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652139+00:00"
+}

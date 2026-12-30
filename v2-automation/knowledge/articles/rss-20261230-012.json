@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261230-012",
+  "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45611",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092487+00:00",
+  "collected_at": "2026-12-30T11:36:49.092487+00:00",
+  "summary": "该论文提出 Aevum，一种通过确定性重放来验证 LLM 推理过程的方法，旨在实现准确且可扩展的推理验证。其核心价值在于解决 LLM 推理结果难以复现和审计的问题，为模型行为的可靠性评估与安全部署提供技术支撑。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652128+00:00"
+}

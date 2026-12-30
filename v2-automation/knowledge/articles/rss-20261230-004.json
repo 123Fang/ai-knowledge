@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261230-004",
+  "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.45468",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-30T11:36:49.092422+00:00",
+  "collected_at": "2026-12-30T11:36:49.092422+00:00",
+  "summary": "该论文提出一种无需预先固定偏好 elicitation 方法的新框架：利用 prior-data fitted network（PDN）从用户偏好数据中同时推断多准则决策方法及其参数。其核心价值在于将方法选择与参数估计统一为概率推断问题，避免人工指定决策模型带来的偏差，并可借助先验数据拟合提升小样本下的推断效率。该工作对多准则决策、偏好学习与人机交互中的个性化推荐具有参考意义。",
+  "score": 7,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2026-12-30T11:37:29.652105+00:00"
+}
