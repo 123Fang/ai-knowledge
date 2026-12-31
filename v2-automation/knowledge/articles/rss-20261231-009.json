@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261231-009",
+  "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47277",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T11:58:20.683916+00:00",
+  "collected_at": "2026-12-31T11:58:20.683916+00:00",
+  "summary": "该论文提出了 Semantic-Agent 框架，利用基于 LLM 的智能体进行本体工程（Ontology Engineering）。核心在于将本体构建、维护等任务分解并交由多个 LLM 智能体协作完成，可能结合了工具调用与推理能力。其价值在于探索 LLM 智能体在知识表示与语义建模领域的自动化应用，为降低本体工程的人工成本提供了新思路。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "multi-agent",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T11:58:56.385962+00:00"
+}

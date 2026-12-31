@@ -1,0 +1,19 @@
+{
+  "id": "rss-20261231-002",
+  "title": "Shrooms.md – recreational drugs for your agent",
+  "source": "rss:Hacker News (Best)",
+  "source_url": "https://github.com/xraymemory/shrooms.md",
+  "author": "Hacker News (Best)",
+  "published_at": "2026-12-31T11:58:20.551812+00:00",
+  "collected_at": "2026-12-31T11:58:20.551812+00:00",
+  "summary": "该项目提出一种为 AI agent 注入“娱乐性药物”效果的概念，通过修改 agent 的提示词或行为模式来模拟药物对认知的影响，探索 agent 行为的可塑性与趣味性。其价值在于以幽默方式展示 prompt engineering 对 agent 行为的极端调控能力，并引发对 agent 安全与可控性的思考。",
+  "score": 5,
+  "tags": [
+    "agent",
+    "prompt-engineering",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T11:58:56.385941+00:00"
+}

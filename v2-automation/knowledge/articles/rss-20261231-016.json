@@ -1,0 +1,20 @@
+{
+  "id": "rss-20261231-016",
+  "title": "Preserving Action Supervision in Long Agent Trajectories with Summary--Witness Compression",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47560",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T11:58:20.683947+00:00",
+  "collected_at": "2026-12-31T11:58:20.683947+00:00",
+  "summary": "该论文针对长程智能体轨迹中动作监督信号易被稀释的问题，提出 Summary--Witness Compression 压缩方法，通过摘要与关键见证（witness）片段保留动作监督信息。其核心价值在于在压缩轨迹长度、降低上下文开销的同时，维持对智能体决策行为的有效监督，从而提升长轨迹场景下的训练与评估质量。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "llm",
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T11:58:56.385986+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20261231-008",
+  "title": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.47265",
+  "author": "arXiv cs.AI",
+  "published_at": "2026-12-31T11:58:20.683911+00:00",
+  "collected_at": "2026-12-31T11:58:20.683911+00:00",
+  "summary": "该论文提出 Looped-RSI 方法，探讨将多个推理步骤或子模块循环整合后，整体性能超越各部分之和的现象。核心在于通过循环迭代与结构化整合，提升大语言模型在复杂推理任务中的表现。该工作为推理增强与模型架构设计提供了新的视角和实证分析。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2026-12-31T11:58:56.385958+00:00"
+}
