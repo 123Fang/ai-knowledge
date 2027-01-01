@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-013",
+  "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49404",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458145+00:00",
+  "collected_at": "2027-01-01T12:16:01.458145+00:00",
+  "summary": "该论文提出 FullStackArena，一个用于评估浏览器智能体（browser agents）在动态且随时间演化的全栈环境中的基准测试框架。其核心价值在于弥补现有评测多集中于静态、单步任务，而忽视真实 Web 应用持续变化与全栈交互复杂性的不足。通过构建时间演化、状态变化的全栈环境，该工作能够更真实地衡量智能体的工具使用、规划与适应能力。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "tool-use"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846886+00:00"
+}

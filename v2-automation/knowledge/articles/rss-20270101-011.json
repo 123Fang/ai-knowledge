@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-011",
+  "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49363",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458137+00:00",
+  "collected_at": "2027-01-01T12:16:01.458137+00:00",
+  "summary": "该论文探讨了利用大语言模型（LLM）驱动知识图谱构建的方法，旨在弥合理论知识与实际应用之间的差距。核心内容可能涉及如何通过LLM自动化抽取实体与关系、构建结构化知识表示，并评估其在真实场景中的效果。其价值在于为知识图谱的快速构建提供了一种可扩展的AI驱动方案，有助于降低人工构建成本并提升知识整合效率。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "rag",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846880+00:00"
+}

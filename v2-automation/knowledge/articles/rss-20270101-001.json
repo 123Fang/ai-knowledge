@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-001",
+  "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49216",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458056+00:00",
+  "collected_at": "2027-01-01T12:16:01.458056+00:00",
+  "summary": "该论文提出 SLMCoach，一种面向小语言模型（SLM）推理效率的上下文自适应 LM-Head 缓存方法，通过跨对话轮次复用 LM-Head 计算结果来减少重复计算开销。其核心价值在于在保持生成质量的同时降低 SLM 推理延迟与计算成本，适用于资源受限场景下的高效部署。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846835+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-010",
+  "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49353",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458132+00:00",
+  "collected_at": "2027-01-01T12:16:01.458132+00:00",
+  "summary": "该论文研究大语言模型中存在的隐蔽群体条件行为，即模型可能针对特定群体（如人口统计特征或用户身份）表现出未被显式训练或声明的差异化行为。作者提出了一种发现此类隐藏行为的方法，旨在揭示模型潜在的社会偏见与安全风险。这项工作对于LLM的可解释性、公平性评估和安全部署具有重要价值，尤其有助于识别难以通过常规测试发现的隐性歧视模式。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846877+00:00"
+}

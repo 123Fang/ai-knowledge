@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-005",
+  "title": "On the reliability of introspective self-reports in language models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49305",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458108+00:00",
+  "collected_at": "2027-01-01T12:16:01.458108+00:00",
+  "summary": "该论文探讨了语言模型内省自我报告（introspective self-reports）的可靠性，即模型对自身内部状态、知识或推理过程的描述是否准确可信。研究通过设计实验评估模型自我报告与真实行为之间的一致性，揭示了模型在自我认知方面可能存在的偏差与局限。这项工作对于理解模型的可解释性、校准以及安全评估具有重要价值，提醒研究者和实践者谨慎对待模型的自我陈述。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846861+00:00"
+}

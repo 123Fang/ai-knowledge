@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-019",
+  "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49620",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458181+00:00",
+  "collected_at": "2027-01-01T12:16:01.458181+00:00",
+  "summary": "该论文提出 ReCast 方法，利用三种输入信息对循环神经网络（或类似序列模型）中的检查点进行压缩，以降低训练或推理过程中的存储与传输开销。其核心价值在于在保持模型状态信息的前提下显著减少检查点体积，为长序列训练和资源受限场景提供更高效的检查点管理方案。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846903+00:00"
+}

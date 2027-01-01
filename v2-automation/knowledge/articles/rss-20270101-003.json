@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-003",
+  "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49257",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458093+00:00",
+  "collected_at": "2027-01-01T12:16:01.458093+00:00",
+  "summary": "该论文研究在语言模型记忆受限的条件下，如何识别文本是否曾被模型见过（即先验暴露识别），提出名为 Akili 的方法。其核心价值在于为模型记忆边界下的数据污染检测、隐私审计和训练数据溯源提供技术手段，有助于评估语言模型对训练数据的记忆程度。",
+  "score": 6,
+  "tags": [
+    "llm",
+    "evaluation",
+    "security"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846854+00:00"
+}

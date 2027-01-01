@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-006",
+  "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49306",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458114+00:00",
+  "collected_at": "2027-01-01T12:16:01.458114+00:00",
+  "summary": "该论文提出了一种以制品（artifact）为驱动、结合多模态大语言模型（LLM）的人在回路（human-in-the-loop）元数据模式开发方法。核心价值在于利用多模态 LLM 辅助从制品中提取和演化元数据模式，同时保留人类专家在关键决策中的审核与修正，从而提升模式开发的效率与准确性。该方法适用于需要处理异构数字制品并构建结构化元数据体系的场景。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "vision",
+    "prompt-engineering"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846864+00:00"
+}

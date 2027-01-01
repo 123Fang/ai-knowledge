@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-007",
+  "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49312",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458119+00:00",
+  "collected_at": "2027-01-01T12:16:01.458119+00:00",
+  "summary": "这是第5届逻辑与编程实践研讨会（LPOP）的论文集，主题聚焦于面向可信AI的严谨知识表示与高效查询技术。内容涵盖逻辑编程、知识表示与推理、查询优化等方向，旨在通过形式化方法提升AI系统的可靠性与可解释性。该论文集为可信AI研究提供了理论与实践结合的学术参考，适合关注逻辑推理与知识工程的研究者。",
+  "score": 6,
+  "tags": [
+    "reasoning",
+    "evaluation"
+  ],
+  "audience": "advanced",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846867+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-015",
+  "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49421",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458153+00:00",
+  "collected_at": "2027-01-01T12:16:01.458153+00:00",
+  "summary": "该论文提出了 SAGEflex 平台，用于实现基于智能体的可扩展电网边缘灵活性管理。平台通过多智能体架构协调分布式能源资源，支持大规模电网边缘场景下的灵活调度与优化。其核心价值在于提供可扩展的智能体框架，以应对电网边缘设备异构性和实时性挑战，推动智能体技术在能源领域的实际部署。",
+  "score": 7,
+  "tags": [
+    "multi-agent",
+    "deployment"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846891+00:00"
+}

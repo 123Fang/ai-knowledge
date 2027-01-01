@@ -1,0 +1,19 @@
+{
+  "id": "rss-20270101-018",
+  "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49532",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458166+00:00",
+  "collected_at": "2027-01-01T12:16:01.458166+00:00",
+  "summary": "该内容介绍了Newtonometry，一个用于评估AI智能体在应用科学领域表现的基准测试框架。它旨在衡量智能体在科学实验、数据分析等实际应用场景中的能力，为AI在科学领域的落地提供标准化评估工具。其价值在于填补了应用科学领域智能体评测的空白，有助于推动AI在科研中的可靠应用。",
+  "score": 7,
+  "tags": [
+    "agent",
+    "evaluation",
+    "reasoning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846900+00:00"
+}

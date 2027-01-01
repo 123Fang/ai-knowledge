@@ -1,0 +1,18 @@
+{
+  "id": "rss-20270101-020",
+  "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+  "source": "rss:arXiv cs.AI",
+  "source_url": "https://arxiv.org/abs/2612.49633",
+  "author": "arXiv cs.AI",
+  "published_at": "2027-01-01T12:16:01.458186+00:00",
+  "collected_at": "2027-01-01T12:16:01.458186+00:00",
+  "summary": "该论文提出 BPEByte 方法，旨在解决分层字节级语言模型在鲁棒修补（patching）任务中的挑战。其核心思想是复用预训练 BPE 词表的先验知识，为字节级模型提供更稳定的子词级表示，从而提升模型在噪声或对抗性字节输入下的修补能力。该方法有望增强字节级模型在低资源语言、代码生成等场景中的鲁棒性和泛化性能。",
+  "score": 7,
+  "tags": [
+    "llm",
+    "fine-tuning"
+  ],
+  "audience": "intermediate",
+  "status": "review",
+  "updated_at": "2027-01-01T12:16:36.846906+00:00"
+}
